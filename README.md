@@ -36,3 +36,15 @@ Cada corte debe incluir el universo de mesas para una sola categoría y jurisdic
 ## Control de calidad
 
 Ejecutá `node pruebas.cjs` para validar estructuras, sumas, controles del importador y casos de adjudicación. Las reglas y magnitudes son escenarios de referencia. Validalas contra la convocatoria de cada distrito. El sitio no reemplaza la proclamación ni la consulta de telegramas o actas.
+
+## Edición 2.0 · Observatorio permanente
+
+La portada nueva es `#observatorio`. La URL `#inicio` sigue abriendo el atlas territorial (para conservar los enlaces de la versión anterior). El monitor institucional registra el estado editorial de los hitos; no es un feed automático. En `#encuestas` se consulta la base pública `data/encuestas.json`, con una fila por escenario, no por ola. El mismo trabajo de campo puede tener varias preguntas.
+
+La tabla permite ver todos los escenarios de un cargo o elegir uno, sin combinar ámbitos, preguntas ni bases. La serie usa fechas de fin de campo. Los márgenes son los informados por las fuentes; los no informados quedan vacíos. La estimación ponderada usa una sola ola (la última) por consultora, vida media de 30 días y raíz del tamaño muestral limitada a 4.000, con 1.000 como tamaño de referencia si se desconoce. Se bloquea la agregación de ofertas distintas y preguntas incompletas salvo balotajes comparables. La envolvente descriptiva amplía el rango de puntos observados por los márgenes publicados. No es un intervalo de confianza del agregado ni pronóstico electoral. No se imputan indecisos ni se calculan probabilidades de victoria sin calibración histórica.
+
+El formulario guarda estudios **locales** en localStorage; permite edición, borrado y exportación/importación JSON. No se cargan datos personales ni microdatos. La publicación editorial de estudios propios requiere copiar las fichas verificadas desde la exportación al archivo `data/encuestas.json` mediante un commit. No se almacenan credenciales ni hay backend de cuentas. La aplicación ofrece CSV del cuadro filtrado y JSON de respaldo de los estudios propios.
+
+Cada estudio contiene id, j (N/C/P), office, scenario (nombre común para preguntas comparables), firm, start/end (ISO), n, moe (pp), confidence, method, design, source, values (objeto de opción: porcentaje), note, basis (total/validos), kind. Usar null para valores técnicos no informados. Mantener las denominaciones exactas, distinguir valores faltantes de ceros y registrar las discrepancias en note. Las encuestas públicas son una selección editorial inicial, no todas las encuestas existentes.
+
+Pruebas: `node pruebas-encuestas.cjs` y `node pruebas.cjs`.

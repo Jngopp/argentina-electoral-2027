@@ -1,0 +1,17 @@
+const assert=require("node:assert/strict"),P=require("./encuestas.js");
+const rows=require("./data/encuestas.json").map(P.validate);
+assert.equal(new Set(rows.map(p=>p.id)).size,rows.length);
+const a=rows.filter(p=>p.scenario==="Balotaje · Milei vs. Kicillof");
+const m=P.aggregate(a);assert.equal(m.count,4);assert.equal(m.missingMargin,1);assert(m.entries.every(e=>e.low<=e.mean&&e.mean<=e.high));
+assert.equal(P.aggregate([...a,{...a[0],basis:"validos"}]),null);
+assert.equal(P.aggregate([...a,{...a[0],j:"P"}]),null);
+assert.equal(P.aggregate([...a,{...a[0],values:{...a[0].values,"Candidato X":1}}]),null);
+assert.equal(P.aggregate([...a,{...a[0],id:"duplicate"}]).count,4);
+assert.equal(P.aggregate(a,false).entries[0].mean,43.5);
+assert.equal(P.aggregate(rows.filter(p=>p.scenario==="Candidaturas · primera vuelta")),null);
+assert.throws(()=>P.validate({...a[0],values:{"A":70,"B":70}}));
+assert.throws(()=>P.validate({...a[0],values:{"A":-1,"B":70}}));
+assert.throws(()=>P.validate({...a[0],source:"javascript:alert(1)"}));
+assert.throws(()=>P.validate({...a[0],start:"2026-02-30"}));
+assert.throws(()=>P.validate({...a[0],n:1.5}));
+console.log(rows.length+" escenarios verificados; agregación, identidad de oferta, deduplicación y validaciones correctas.");

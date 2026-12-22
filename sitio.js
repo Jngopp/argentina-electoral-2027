@@ -17,6 +17,8 @@ const names = {
   P5: "Senado provincial",
 };
 const sections = {
+  observatorio: "Observatorio",
+  encuestas: "Encuestas",
   inicio: "Atlas electoral",
   personas: "Precandidaturas",
   agenda: "Calendario",
@@ -231,6 +233,7 @@ function hideGuide() {
   $("hint")?.remove();
 }
 const steps = [
+  ["Seguí la actualidad", "La portada reúne el calendario, los hitos institucionales y los últimos sondeos. En Encuestas podés filtrar escenarios, comparar fichas y cargar tus propios estudios.", "encuestas"],
   [
     "Elegí una jurisdicción",
     "Usá Nación, CABA o PBA en la cabecera. Al cambiar, el atlas adapta los cargos y las divisiones territoriales.",
@@ -258,12 +261,12 @@ function guide(i = 0) {
   show(
     '<div class="eyebrow">Guía breve · ' +
       (i + 1) +
-      " / 4</div><h2>" +
+      " / " + steps.length + "</div><h2>" +
       title +
       "</h2><p>" +
       body +
       '</p><div class="flex"><button id="see">Explorar ahora</button><button id="next" class="primary">' +
-      (i === 3 ? "Finalizar" : "Siguiente →") +
+      (i === steps.length - 1 ? "Finalizar" : "Siguiente →") +
       '</button></div><p><label class="inline"><input id="never" type="checkbox" ' +
       (off() ? "checked" : "") +
       "> No mostrar la invitación al entrar</label></p>",
@@ -277,7 +280,7 @@ function guide(i = 0) {
     }
   };
   $("next").onclick = () =>
-    i < 3 ? guide(i + 1) : (hideGuide(), modal.close());
+    i < steps.length - 1 ? guide(i + 1) : (hideGuide(), modal.close());
   $("see").onclick = () => {
     modal.close();
     go(p);
@@ -303,7 +306,7 @@ function render() {
   if (modal.open) modal.close();
   page = Object.hasOwn(sections, location.hash.slice(1))
     ? location.hash.slice(1)
-    : "inicio";
+    : "observatorio";
   $("jur").innerHTML = Object.entries(modes)
     .map(
       ([k, v]) =>
@@ -341,6 +344,8 @@ function render() {
   )
     $("nav").scrollLeft = active.offsetLeft - 50;
   ({
+    observatorio: observatory,
+    encuestas: pollsPage,
     inicio: atlas,
     personas: directory,
     agenda: agenda,
@@ -2257,7 +2262,7 @@ function method() {
     ) +
     "</p>" +
     "<p>En provincia se simula con los votos de lista ingresados. Se adjudican cocientes enteros, una banca por residuo en orden decreciente entre quienes alcanzan el cociente y, si faltan, el resto a la lista más votada. Si ninguna lista llega al cociente, este se reduce por mitades según el art. 110. Verificá la convocatoria, los votos computables y la magnitud antes de usar los escenarios. La continuidad de bancas se carga manualmente.</p>" +
-    "<h2>Créditos y privacidad</h2><p>Las fotografías tienen autor y licencia enlazados en cada ficha. Ilustración de portada generada para esta edición. Tipografías Source Serif 4 y Source Sans 3 de Adobe, bajo SIL OFL. Cartografía interactiva con Leaflet. La guía guarda la preferencia en este navegador. Los CSV importados se procesan en memoria.</p></article>";
+    "<h2>Créditos y privacidad</h2><p>Las fotografías tienen autor y licencia enlazados en cada ficha. Ilustración de portada generada para esta edición. Tipografías Source Serif 4 y Source Sans 3 de Adobe, bajo SIL OFL. Cartografía interactiva con Leaflet. La guía guarda la preferencia en este navegador. Los CSV importados del escrutinio y archivo se procesan en memoria. Los estudios propios de opinión pública se guardan en el navegador hasta que el usuario los elimina; se exportan en JSON. Los estudios públicos se actualizan editorialmente.</p></article>";
 }
 $("menu").onclick = () => {
   show(
