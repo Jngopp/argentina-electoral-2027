@@ -56,3 +56,12 @@ Pruebas: `node pruebas-encuestas.cjs` y `node pruebas.cjs`.
 - Control de calidad adicional: `node pruebas-poder.cjs`.
 
 En modo CABA, Poder territorial muestra las 15 presidencias comunales según directorios GCBA (incluidas páginas históricas del mandato); en PBA muestra el directorio provincial de 135 intendencias y colorea las listas ganadoras de las elecciones de intendentes de 2023 según el archivo provisorio. El directorio institucional puede no reflejar licencias, reemplazos recientes o cambios de afiliación. No debe confundirse el ganador de 2023 con el partido actual de la autoridad.
+
+## Edición 2.2 · Dinámica y evidencia retrospectiva
+
+- `#dinamica`: cortes de composición de Diputados de Nación (diciembre 2025 y 2026) y Legislatura CABA (recambio 2025 y consulta 2026), nueve actas nominales replicadas con desglose por bloque, cinco pases individuales documentados, cronología de acuerdos y rupturas. Cada corte distingue denominaciones y clasificación faltante, sin inferir pases de diferencias agregadas.
+- Cohesión de Rice ponderada por votos sí/no por acta, excluye abstenciones/otros. Monobloques identificados. Selección no representativa de todo el universo parlamentario.
+- Juntas comunales: reconstrucción D'Hondt desde votos DINE 2023 por comuna, coincide con el total oficial 56 JxC, 34 UxP y 15 LLA. PBA: directorio y mapa de 135 municipios; composición documentada en General Pueyrredón y La Plata (cortes diferentes). Los demás permanecen sin datos de concejo.
+- `#precision`: 22 mediciones históricas de tres elecciones, con resultados definitivos y comparación condicional A/(A+B), MAE, RMSE, sesgo, sensibilidad empírica y validación exploratoria reteniendo una elección. No es un modelo calibrado para predecir 2027; no se traslada automáticamente a los promedios actuales.
+- Fuentes y exportación CSV/JSON en cada panel. Registros parciales explícitos; las fechas de publicación de recopilaciones no se confunden con finalización del trabajo de campo.
+- Pruebas: `node pruebas-dinamica.cjs`, `node pruebas-encuestas.cjs`, `node pruebas-poder.cjs`.

@@ -1,0 +1,2121 @@
+{
+  "updated": "2026-12-22",
+  "votes": [
+    {
+      "title": "Reforma electoral · general",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/be99c70b-5223-4cba-9365-c43d9a3eee5b",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 94,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 92,
+          "abst": 0,
+          "other": 0,
+          "total": 92
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 11,
+          "no": 6,
+          "abst": 0,
+          "other": 1,
+          "total": 18
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Argentina Federal",
+          "yes": 7,
+          "no": 0,
+          "abst": 1,
+          "other": 1,
+          "total": 9
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 0,
+          "no": 3,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 0,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 1
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Izquierda Socialista",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Coherencia",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Cambia Tucumán",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2026-12-16",
+      "type": "General"
+    },
+    {
+      "title": "Biocombustibles · general",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/0ebd73a1-1f85-4fff-81ef-f8f8e76013e8",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 92,
+          "no": 0,
+          "abst": 0,
+          "other": 2,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 11,
+          "no": 61,
+          "abst": 8,
+          "other": 12,
+          "total": 92
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 16,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 18
+        },
+        {
+          "block": "PRO",
+          "yes": 0,
+          "no": 0,
+          "abst": 11,
+          "other": 1,
+          "total": 12
+        },
+        {
+          "block": "Argentina Federal",
+          "yes": 8,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 9
+        },
+        {
+          "block": "UCR",
+          "yes": 5,
+          "no": 0,
+          "abst": 1,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 3,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Independencia",
+          "yes": 3,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 0,
+          "abst": 1,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 0,
+          "no": 0,
+          "abst": 2,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 0,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 1
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Coherencia",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Izquierda Socialista",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Cambia Tucumán",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2026-12-17",
+      "type": "General"
+    },
+    {
+      "title": "Reforma electoral · capítulo II",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/44349ecb-6edd-4d9b-ab59-5bc201a21796",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 94,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 1,
+          "no": 91,
+          "abst": 0,
+          "other": 0,
+          "total": 92
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 11,
+          "no": 6,
+          "abst": 0,
+          "other": 1,
+          "total": 18
+        },
+        {
+          "block": "PRO",
+          "yes": 11,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Argentina Federal",
+          "yes": 4,
+          "no": 3,
+          "abst": 1,
+          "other": 1,
+          "total": 9
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 0,
+          "no": 3,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 0,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 1
+        },
+        {
+          "block": "Cambia Tucumán",
+          "yes": 0,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Izquierda Socialista",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Coherencia",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2026-12-16",
+      "type": "Particular"
+    },
+    {
+      "title": "Defensa de soberanía · general",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/9e848357-960a-4de7-9d88-bedbc576c195",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 93,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 90,
+          "abst": 0,
+          "other": 2,
+          "total": 92
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 10,
+          "no": 7,
+          "abst": 0,
+          "other": 1,
+          "total": 18
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Argentina Federal",
+          "yes": 8,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 9
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 0,
+          "no": 3,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 0,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 1
+        },
+        {
+          "block": "Coherencia",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Izquierda Socialista",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Cambia Tucumán",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2026-12-16",
+      "type": "General"
+    },
+    {
+      "title": "Defensa de soberanía · título II",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/1dae6859-098e-4ba0-9ef4-0e00916f9f42",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 93,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 89,
+          "abst": 0,
+          "other": 3,
+          "total": 92
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 3,
+          "no": 14,
+          "abst": 0,
+          "other": 1,
+          "total": 18
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Argentina Federal",
+          "yes": 6,
+          "no": 2,
+          "abst": 0,
+          "other": 1,
+          "total": 9
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 0,
+          "no": 3,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "MID",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 0,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 1
+        },
+        {
+          "block": "Izquierda Socialista",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Coherencia",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Cambia Tucumán",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2026-12-16",
+      "type": "Particular"
+    },
+    {
+      "title": "Presupuesto 2026 · capítulo IX",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/45af8029-cf01-41d2-8c12-d8ca54ea49db",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 94,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 88,
+          "abst": 0,
+          "other": 5,
+          "total": 93
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 0,
+          "no": 0,
+          "abst": 14,
+          "other": 3,
+          "total": 17
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Innovación Federal",
+          "yes": 7,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 7
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 3,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "País Federal",
+          "yes": 1,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 0,
+          "abst": 1,
+          "other": 1,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2025-12-18",
+      "type": "Particular"
+    },
+    {
+      "title": "Presupuesto 2026 · capítulo VIII",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/798c88eb-4866-4411-a6a3-ff85641233cf",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 94,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 88,
+          "abst": 0,
+          "other": 5,
+          "total": 93
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 0,
+          "no": 1,
+          "abst": 13,
+          "other": 3,
+          "total": 17
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Innovación Federal",
+          "yes": 7,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 7
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "País Federal",
+          "yes": 1,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 3,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 1,
+          "abst": 1,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 1,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2025-12-18",
+      "type": "Particular"
+    },
+    {
+      "title": "Presupuesto 2026 · capítulo VII",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/268ad342-ca89-4bd5-88e9-e62d08cf2324",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 94,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 88,
+          "abst": 0,
+          "other": 5,
+          "total": 93
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 0,
+          "no": 0,
+          "abst": 14,
+          "other": 3,
+          "total": 17
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Innovación Federal",
+          "yes": 7,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 7
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "País Federal",
+          "yes": 1,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 3,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2025-12-18",
+      "type": "Particular"
+    },
+    {
+      "title": "Presupuesto 2026 · capítulo II",
+      "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/d8ae5989-4ccb-4434-8ff8-27f3fd72a1b7",
+      "rows": [
+        {
+          "block": "La Libertad Avanza",
+          "yes": 94,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 94
+        },
+        {
+          "block": "Unión por la Patria",
+          "yes": 0,
+          "no": 88,
+          "abst": 0,
+          "other": 5,
+          "total": 93
+        },
+        {
+          "block": "Provincias Unidas",
+          "yes": 0,
+          "no": 1,
+          "abst": 13,
+          "other": 3,
+          "total": 17
+        },
+        {
+          "block": "PRO",
+          "yes": 12,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 12
+        },
+        {
+          "block": "Innovación Federal",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 7
+        },
+        {
+          "block": "UCR",
+          "yes": 6,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 6
+        },
+        {
+          "block": "País Federal",
+          "yes": 1,
+          "no": 1,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Independencia",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 1,
+          "total": 3
+        },
+        {
+          "block": "Elijo Catamarca",
+          "yes": 3,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 3
+        },
+        {
+          "block": "Encuentro Federal",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "PTS",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Coalición Cívica",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Partido Obrero",
+          "yes": 0,
+          "no": 2,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "MID",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "Producción y Trabajo",
+          "yes": 2,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 2
+        },
+        {
+          "block": "La Neuquinidad",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Por Santa Cruz",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Primero San Luis",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Defendamos Córdoba",
+          "yes": 0,
+          "no": 1,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        },
+        {
+          "block": "Adelante Buenos Aires",
+          "yes": 1,
+          "no": 0,
+          "abst": 0,
+          "other": 0,
+          "total": 1
+        }
+      ],
+      "date": "2025-12-18",
+      "type": "Particular"
+    }
+  ],
+  "passes": [
+    {
+      "name": "Oscar Herrera Ahuad",
+      "district": "Misiones",
+      "from": "Innovación Federal",
+      "to": "Argentina Federal",
+      "date": "2026-08-26",
+      "source": "https://mptnoticias.com/se-presento-el-nuevo-bloque-argentina-federal-en-el-congreso-de-la-nacion/"
+    },
+    {
+      "name": "Alberto Arrúa",
+      "district": "Misiones",
+      "from": "Innovación Federal",
+      "to": "Argentina Federal",
+      "date": "2026-08-26",
+      "source": "https://mptnoticias.com/se-presento-el-nuevo-bloque-argentina-federal-en-el-congreso-de-la-nacion/"
+    },
+    {
+      "name": "Yamila Ruiz",
+      "district": "Misiones",
+      "from": "Innovación Federal",
+      "to": "Argentina Federal",
+      "date": "2026-08-26",
+      "source": "https://mptnoticias.com/se-presento-el-nuevo-bloque-argentina-federal-en-el-congreso-de-la-nacion/"
+    },
+    {
+      "name": "Daniel Vancsik",
+      "district": "Misiones",
+      "from": "Innovación Federal",
+      "to": "Argentina Federal",
+      "date": "2026-08-26",
+      "source": "https://mptnoticias.com/se-presento-el-nuevo-bloque-argentina-federal-en-el-congreso-de-la-nacion/"
+    },
+    {
+      "name": "Mariano Campero",
+      "district": "Tucumán",
+      "from": "La Libertad Avanza",
+      "to": "Cambia Tucumán",
+      "date": "2026-11-19",
+      "source": "https://www.ambito.com/ambito-nacional/el-diputado-tucumano-mariano-campero-dio-el-portazo-y-renuncio-al-bloque-lla-n6347256/amp",
+      "official": "https://votaciones.hcdn.gob.ar/pdf/acta/6060#page=9"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-07-10",
+      "j": [
+        "P"
+      ],
+      "type": "Alianza electoral",
+      "name": "Fuerza Patria",
+      "desc": "El PJ bonaerense presentó el frente Fuerza Patria para la elección provincial de septiembre.",
+      "source": "https://grupolaprovincia.com/amp/587058/fuerza-patria-el-peronismo-bonaerense-oficializo-su-unidad-para-enfrentar-a-mile"
+    },
+    {
+      "date": "2025-08-08",
+      "j": [
+        "N",
+        "C",
+        "P"
+      ],
+      "type": "Alianza electoral",
+      "name": "LLA y PRO",
+      "desc": "Acuerdo para competir juntos en la elección legislativa nacional en CABA y PBA. No implica fusión de partidos ni de todos sus bloques.",
+      "source": "https://chequeado.com/nota/cierre-de-alianzas-para-las-elecciones-del-26-de-octubre-de-2025-como-quedo-el-mapa-politico-en-caba-buenos-aires-cordoba-y-santa-fe/"
+    },
+    {
+      "date": "2025-08-08",
+      "j": [
+        "N",
+        "P"
+      ],
+      "type": "Ruptura y realineamiento",
+      "name": "Provincias Unidas",
+      "desc": "El espacio bonaerense Somos Buenos Aires pasó a presentarse como Provincias Unidas para octubre, con salida de Emilio Monzó y Margarita Stolbizer del armado.",
+      "source": "https://dib.com.ar/2025/08/alianzas-en-pba-grabois-se-rebela-monzo-rompe-somos-desaparece-y-desembarcan-los-gobernadores"
+    },
+    {
+      "date": "2026-08-26",
+      "j": [
+        "N"
+      ],
+      "type": "Nuevo bloque",
+      "name": "Argentina Federal",
+      "desc": "Nueve diputados de Misiones, Salta, San Luis y Formosa presentaron una bancada presidida por Oscar Herrera Ahuad.",
+      "source": "https://mptnoticias.com/se-presento-el-nuevo-bloque-argentina-federal-en-el-congreso-de-la-nacion/"
+    },
+    {
+      "date": "2026-11-19",
+      "j": [
+        "N"
+      ],
+      "type": "Pase legislativo",
+      "name": "Cambia Tucumán",
+      "desc": "Mariano Campero comunicó su salida de LLA y la constitución de un monobloque.",
+      "source": "https://www.ambito.com/ambito-nacional/el-diputado-tucumano-mariano-campero-dio-el-portazo-y-renuncio-al-bloque-lla-n6347256/amp"
+    }
+  ],
+  "councils": [
+    {
+      "name": "General Pueyrredón",
+      "cut": "Consulta 22/12/2026",
+      "source": "https://concejomdp.gov.ar/institucional/listado_bloques.php",
+      "blocks": {
+        "Acción Marplatense – MDF": 4,
+        "Coalición Cívica": 1,
+        "Frente Renovador": 2,
+        "La Libertad Avanza": 4,
+        "PRO": 5,
+        "UCR + Nuevos Aires": 4,
+        "Unión por la Patria": 4
+      }
+    },
+    {
+      "name": "La Plata",
+      "cut": "Recambio 11/12/2025",
+      "source": "https://infocronos.com.ar/nota/53162/alak-encabezo-la-jura-de-los-concejales-electos-en-la-plata-y-se-definio-el-nuevo-mapa-de-bloques/",
+      "blocks": {
+        "Fuerza Patria": 12,
+        "La Libertad Avanza": 7,
+        "PRO": 2,
+        "ASAP Nueva Generación": 1,
+        "UCR": 1,
+        "Propuesta Vecinal": 1
+      }
+    }
+  ],
+  "contests": [
+    {
+      "id": "N23",
+      "j": "N",
+      "label": "Balotaje presidencial 2023",
+      "date": "2023-11-19",
+      "rival": "Sergio Massa",
+      "first": "Javier Milei",
+      "actual": [
+        14554560,
+        11598720
+      ],
+      "source": "https://www.infobae.com/judiciales/2023/11/28/javier-milei-y-sergio-massa-sumaron-mas-votos-en-el-escrutinio-definitivo-de-las-elecciones-presidenciales-2023/"
+    },
+    {
+      "id": "P25",
+      "j": "P",
+      "label": "Diputados nacionales · PBA 2025",
+      "date": "2025-10-26",
+      "first": "LLA",
+      "rival": "Fuerza Patria",
+      "actual": [
+        3649988,
+        3620634
+      ],
+      "source": "https://tn.com.ar/politica/2025/11/05/el-escrutinio-definitivo-en-pba-confirmo-el-triunfo-de-lla-supero-a-fuerza-patria-por-29354-votos/"
+    },
+    {
+      "id": "C25",
+      "j": "C",
+      "label": "Legislatura porteña 2025",
+      "date": "2025-05-18",
+      "first": "Manuel Adorni",
+      "rival": "Leandro Santoro",
+      "actual": [
+        495966,
+        450559
+      ],
+      "source": "https://electoralcaba.gob.ar/wp-content/uploads/2025/06/Resolucion-30.5-y-anexo.pdf#page=4"
+    }
+  ],
+  "polls": [
+    {
+      "contest": "N23",
+      "firm": "CB Consultora",
+      "a": 46.3,
+      "b": 43.1,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "AtlasIntel",
+      "a": 48.5,
+      "b": 44.7,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "CIGP",
+      "a": 49.6,
+      "b": 47,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "Inteligencia Analítica",
+      "a": 43.3,
+      "b": 43.1,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "Analogías",
+      "a": 34.3,
+      "b": 42.4,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "Proyección",
+      "a": 34.2,
+      "b": 44.6,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "Zuban Córdoba",
+      "a": 43.1,
+      "b": 45.4,
+      "published": "2023-11-06",
+      "source": "https://eleconomista.com.ar/politica/encuestas-balotaje-quien-lidera-preferencia-electoral-argentina-n68033",
+      "basis": "Valores difundidos; campo no consignado"
+    },
+    {
+      "contest": "N23",
+      "firm": "Áltica",
+      "a": 50.2,
+      "b": 46.6,
+      "published": null,
+      "source": "https://chequeado.com/el-explicador/ninguna-encuesta-pronostico-los-mas-de-11-puntos-de-ventaja-de-javier-milei-sobre-sergio-massa-en-el-balotaje-2023/",
+      "basis": "Relevamiento previo al balotaje, reseñado el 21/11; fecha de publicación original sin verificar"
+    },
+    {
+      "contest": "N23",
+      "firm": "DC Consultores",
+      "a": 50.1,
+      "b": 44.6,
+      "published": null,
+      "source": "https://chequeado.com/el-explicador/ninguna-encuesta-pronostico-los-mas-de-11-puntos-de-ventaja-de-javier-milei-sobre-sergio-massa-en-el-balotaje-2023/",
+      "basis": "Relevamiento previo al balotaje, reseñado el 21/11; fecha de publicación original sin verificar"
+    },
+    {
+      "contest": "P25",
+      "firm": "Tendencias",
+      "a": 31.5,
+      "b": 40.2,
+      "published": "2025-10-17",
+      "source": "https://consultoratendencias.com/archivo-encuestas/PBA%20TENDENCIAS%20OCTUBRE.pdf#page=3",
+      "basis": "Total entrevistados",
+      "n": 2863
+    },
+    {
+      "contest": "P25",
+      "firm": "Nueva Comunicación",
+      "a": 31.5,
+      "b": 43.8,
+      "published": "2025-10-17",
+      "source": "https://www.lapoliticaonline.com/amp/329689-una-encuesta-le-otorga-doce-puntos-de-ventaja-a-taiana-sobre-santilli/",
+      "basis": "Intención de voto difundida",
+      "n": null
+    },
+    {
+      "contest": "P25",
+      "firm": "Proyección",
+      "a": 30.2,
+      "b": 37.4,
+      "published": "2025-10-18",
+      "source": "https://semanariodejunin.com.ar/nota/64134/se-entusiasma-fuerza-patria-taiana-supera-a-santilli-y-crece-la-imagen-de-kicillof",
+      "basis": "Intención de voto difundida",
+      "n": null
+    },
+    {
+      "contest": "P25",
+      "firm": "Zuban Córdoba",
+      "a": 33.6,
+      "b": 46.1,
+      "published": "2025-10-12",
+      "source": "https://www.impulsobaires.com.ar/nota/323005/taiana-se-impone-con-46-1-en-provincia-de-buenos-aires-y-santilli-logra-33-6-segun-encuesta/",
+      "basis": "Intención de voto difundida",
+      "n": 1800
+    },
+    {
+      "contest": "C25",
+      "firm": "Federico Aurelio",
+      "a": 21,
+      "b": 27,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "CB Consultora",
+      "a": 19.4,
+      "b": 25.3,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "Proyección",
+      "a": 22.8,
+      "b": 24.6,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "Tendencias",
+      "a": 22.5,
+      "b": 28,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "Opina Argentina",
+      "a": 23.7,
+      "b": 26.6,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "DC Consultores",
+      "a": 29.3,
+      "b": 24.1,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "Dalessio Irol",
+      "a": 31,
+      "b": 27,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "Research 360",
+      "a": 30.1,
+      "b": 27.2,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    },
+    {
+      "contest": "C25",
+      "firm": "Opinaia",
+      "a": 24,
+      "b": 21,
+      "published": "2025-05-16",
+      "source": "https://www.noticiasurbanas.com.ar/elecciones-caba-santoro-lidero-en-10-de-16-encuestas",
+      "basis": "Valores difundidos en recopilación; fecha de campo no consignada"
+    }
+  ],
+  "communes": [
+    {
+      "id": "02007",
+      "name": "Comuna 1",
+      "blocks": {
+        "Juntos por el Cambio": 4,
+        "Unión por la Patria": 2,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02014",
+      "name": "Comuna 2",
+      "blocks": {
+        "Juntos por el Cambio": 5,
+        "Unión por la Patria": 1,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02021",
+      "name": "Comuna 3",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02028",
+      "name": "Comuna 4",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02035",
+      "name": "Comuna 5",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02042",
+      "name": "Comuna 6",
+      "blocks": {
+        "Juntos por el Cambio": 4,
+        "Unión por la Patria": 2,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02049",
+      "name": "Comuna 7",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02056",
+      "name": "Comuna 8",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Unión por la Patria"
+    },
+    {
+      "id": "02063",
+      "name": "Comuna 9",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02070",
+      "name": "Comuna 10",
+      "blocks": {
+        "Juntos por el Cambio": 4,
+        "Unión por la Patria": 2,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02077",
+      "name": "Comuna 11",
+      "blocks": {
+        "Juntos por el Cambio": 4,
+        "Unión por la Patria": 2,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02084",
+      "name": "Comuna 12",
+      "blocks": {
+        "Juntos por el Cambio": 4,
+        "Unión por la Patria": 2,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02091",
+      "name": "Comuna 13",
+      "blocks": {
+        "Juntos por el Cambio": 5,
+        "Unión por la Patria": 1,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02098",
+      "name": "Comuna 14",
+      "blocks": {
+        "Juntos por el Cambio": 5,
+        "Unión por la Patria": 1,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    },
+    {
+      "id": "02105",
+      "name": "Comuna 15",
+      "blocks": {
+        "Juntos por el Cambio": 3,
+        "Unión por la Patria": 3,
+        "La Libertad Avanza": 1
+      },
+      "president": "Juntos por el Cambio"
+    }
+  ]
+}
