@@ -10,3 +10,5 @@ for(const c of d.chambers){
 assert(d.actors.every(a=>a.source.startsWith("https://")));
 assert(d.relations.every(r=>r.source.startsWith("https://")));
 console.log("5 cámaras, 527 bancas, 24 jurisdicciones y 138 registros nominales verificados.");
+for(const [j,n] of [["C",15],["P",135]]){assert.equal(d.local[j].length,n);assert.equal(new Set(d.local[j].map(g=>g.id)).size,n);assert(d.local[j].every(g=>g.source.startsWith("https://")&&g.id.startsWith(j==="C"?"02":"06")));}
+console.log("15 comunas y 135 municipios sin duplicados.");

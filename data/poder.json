@@ -1633,5 +1633,1346 @@
       "note": "Posicionamientos ante el debate de reelecciones; no significa pacto electoral general.",
       "source": "https://www.letrap.com.ar/conurbano/reelecciones-el-pro-lla-y-la-ucr-golpean-la-mesa-y-kicillof-solo-le-queda-el-milagro-los-diez-heroes-n5429048"
     }
-  ]
+  ],
+  "local": {
+    "C": [
+      {
+        "id": "02007",
+        "province": "Comuna 1",
+        "name": "Lucas Portela Lacanette",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-1/junta-comunal-1"
+      },
+      {
+        "id": "02014",
+        "province": "Comuna 2",
+        "name": "Agustín Fox",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-2/junta-comunal-2"
+      },
+      {
+        "id": "02021",
+        "province": "Comuna 3",
+        "name": "Silvia Collin",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gcaba_historico/gobierno/gestion-comunal/comunas/comuna-3/junta-comunal-3"
+      },
+      {
+        "id": "02028",
+        "province": "Comuna 4",
+        "name": "Silvia Mónica Millara",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-4/junta-comunal-4"
+      },
+      {
+        "id": "02035",
+        "province": "Comuna 5",
+        "name": "Sebastián Perdomo Carricart",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-5/junta-comunal-5"
+      },
+      {
+        "id": "02042",
+        "province": "Comuna 6",
+        "name": "Federico Ballán",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-6/junta-comunal-6"
+      },
+      {
+        "id": "02049",
+        "province": "Comuna 7",
+        "name": "Iara Nahir Surt",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-7/junta-comunal-7"
+      },
+      {
+        "id": "02056",
+        "province": "Comuna 8",
+        "name": "Lautaro Miguel Eviner",
+        "ticket": "Unión por la Patria",
+        "family": "Unión por la Patria",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-8/junta-comunal-8"
+      },
+      {
+        "id": "02063",
+        "province": "Comuna 9",
+        "name": "Maximiliano Rodrigo Mosquera Fantoni",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-9/junta-comunal-9"
+      },
+      {
+        "id": "02070",
+        "province": "Comuna 10",
+        "name": "Juan Manuel Oro",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gcaba_historico/gobierno/gestion-comunal/comunas//comuna-10/junta-comunal"
+      },
+      {
+        "id": "02077",
+        "province": "Comuna 11",
+        "name": "Nicolás Ezequiel Mainieri",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-11/junta-comunal"
+      },
+      {
+        "id": "02084",
+        "province": "Comuna 12",
+        "name": "Florencia Mattei",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-12/junta-comunal"
+      },
+      {
+        "id": "02091",
+        "province": "Comuna 13",
+        "name": "Florencia Scavino",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-13/junta-comunal"
+      },
+      {
+        "id": "02098",
+        "province": "Comuna 14",
+        "name": "Martín Cantera",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-14/junta-comunal"
+      },
+      {
+        "id": "02105",
+        "province": "Comuna 15",
+        "name": "Agustín Rodríguez Ponti",
+        "ticket": "Juntos por el Cambio",
+        "family": "Juntos por el Cambio",
+        "source": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/gestion-comunal/comunas/comuna-15/junta-comunal"
+      }
+    ],
+    "P": [
+      {
+        "id": "06007",
+        "province": "Adolfo Alsina",
+        "name": "Javier ANDRÉS",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 39.2,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06014",
+        "province": "Adolfo Gonzales Chaves",
+        "name": "Lucía GÓMEZ",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 55.74,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06021",
+        "province": "Alberti",
+        "name": "Germán LAGO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 57.61,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06028",
+        "province": "Almirante Brown",
+        "name": "Mariano CASCALLARES",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 54.06,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06077",
+        "province": "Arrecifes",
+        "name": "Juan Fernando BOUVIER",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 43.96,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06035",
+        "province": "Avellaneda",
+        "name": "Jorge FERRARESI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 56.63,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06042",
+        "province": "Ayacucho",
+        "name": "Emilio CORDONNIER",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 67.53,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06049",
+        "province": "Azul",
+        "name": "Nelson SOMBRA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 34.56,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06056",
+        "province": "Bahía Blanca",
+        "name": "Federico SUSBIELLES",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 36.66,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06063",
+        "province": "Balcarce",
+        "name": "Esteban REINO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 56.31,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06070",
+        "province": "Baradero",
+        "name": "Esteban SANZIO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 55.87,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06084",
+        "province": "Benito Juárez",
+        "name": "Julio MARINI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 45.44,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06091",
+        "province": "Berazategui",
+        "name": "Juan José MUSSI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 55.65,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06098",
+        "province": "Berisso",
+        "name": "Fabián CAGLIARDI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.18,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06105",
+        "province": "Bolívar",
+        "name": "Marcos PISANO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 42.89,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06112",
+        "province": "Bragado",
+        "name": "Sergio Juan BARENGHI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.96,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06119",
+        "province": "Brandsen",
+        "name": "Fernando RAITELLI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 41.47,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06126",
+        "province": "Campana",
+        "name": "Sebastián ABELLA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 57.05,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06134",
+        "province": "Cañuelas",
+        "name": "Marisa FASSI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.34,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06140",
+        "province": "Capitán Sarmiento",
+        "name": "Fernanda ASTORINO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 53.53,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06147",
+        "province": "Carlos Casares",
+        "name": "Daniel STADNIK",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 45.76,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06154",
+        "province": "Carlos Tejedor",
+        "name": "María Celia GIANINI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 60.67,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06161",
+        "province": "Carmen de Areco",
+        "name": "Iván VILLAGRÁN",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 57.19,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06168",
+        "province": "Castelli",
+        "name": "Francisco ECHARREN",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 58.94,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06175",
+        "province": "Colón",
+        "name": "Waldemar GIORDANO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 48.08,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06189",
+        "province": "Coronel Dorrego",
+        "name": "Juan Carlos CHALDE",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 49.4,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06196",
+        "province": "Coronel Pringles",
+        "name": "Lisandro MATZKIN",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 55.46,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06182",
+        "province": "Coronel de Marina Leonardo Rosales",
+        "name": "Rodrigo ARISTIMUÑO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 35.14,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06203",
+        "province": "Coronel Suárez",
+        "name": "Ricardo MOCCERO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 42.14,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06210",
+        "province": "Chacabuco",
+        "name": "Dario GOLIA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 48.74,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06218",
+        "province": "Chascomús",
+        "name": "Javier GASTÓN",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 46.83,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06224",
+        "province": "Chivilcoy",
+        "name": "Guillermo BRITOS",
+        "ticket": "PRIMERO CHIVILCOY",
+        "family": "Otros espacios",
+        "share": 36.68,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06231",
+        "province": "Daireaux",
+        "name": "Alejandro ACERBO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 56.82,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06238",
+        "province": "Dolores",
+        "name": "Juan Pablo GARCIA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 45.03,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06245",
+        "province": "Ensenada",
+        "name": "Mario SECCO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 62.95,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06252",
+        "province": "Escobar",
+        "name": "Ariel SUJARCHUK",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 52.22,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06260",
+        "province": "Esteban Echeverría",
+        "name": "Fernando GRAY",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 48.46,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06266",
+        "province": "Exaltación de la Cruz",
+        "name": "Diego NANNI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.28,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06270",
+        "province": "Ezeiza",
+        "name": "Interino: Gastón A. GRANADOS",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 60.21,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06274",
+        "province": "Florencio Varela",
+        "name": "Andrés WATSON",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 56.51,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06277",
+        "province": "Florentino Ameghino",
+        "name": "Nahuel MITTELBACH",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 55.86,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06280",
+        "province": "General Alvarado",
+        "name": "Sebastián IANANTUONY",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 44.97,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06287",
+        "province": "General Alvear",
+        "name": "Ramón CAPRA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 45.23,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06294",
+        "province": "General Arenales",
+        "name": "Erica REVILLA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 48.38,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06301",
+        "province": "General Belgrano",
+        "name": "Osvaldo DINAPOLI",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 50.27,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06308",
+        "province": "General Guido",
+        "name": "Carlos ROCHA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 55.63,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06322",
+        "province": "General La Madrid",
+        "name": "Martín RANDAZZO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 55.08,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06329",
+        "province": "General Las Heras",
+        "name": "Javier OSUNA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 51.88,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06336",
+        "province": "General Lavalle",
+        "name": "Nahuel GUARDIA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 46.48,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06315",
+        "province": "General Juan Madariaga",
+        "name": "Carlos SANTORO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 67.19,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06343",
+        "province": "General Paz",
+        "name": "Juan Manuel ALVAREZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 51.9,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06351",
+        "province": "General Pinto",
+        "name": "Alfredo ZAVATARELLI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 52.43,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06357",
+        "province": "General Pueyrredón",
+        "name": "Guillermo MONTENEGRO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 41.24,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06364",
+        "province": "General Rodríguez",
+        "name": "Mauro GARCÍA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 54.39,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06371",
+        "province": "General San Martín",
+        "name": "Fernando MOREIRA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 46.73,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06385",
+        "province": "General Viamonte",
+        "name": "Franco FLEXAS",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 50.21,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06392",
+        "province": "General Villegas",
+        "name": "Gilberto Oscar ALEGRE",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 43.85,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06399",
+        "province": "Guaminí",
+        "name": "José NOBRE FERREIRA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.58,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06406",
+        "province": "Hipólito Yrigoyen",
+        "name": "Luis PUGNANOLI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 54.59,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06408",
+        "province": "Hurlingham",
+        "name": "Damián Gabriel SELCI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 45.23,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06410",
+        "province": "Ituzaingó",
+        "name": "Pablo DESCALZO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 42.99,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06412",
+        "province": "José C. Paz",
+        "name": "Mario ISHII",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 52.95,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06413",
+        "province": "Junín",
+        "name": "Pablo PETRECCA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 44.19,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06420",
+        "province": "La Costa",
+        "name": "Juan DE JESÚS",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 36.67,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06427",
+        "province": "La Matanza",
+        "name": "Fernando ESPINOZA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 53.68,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06441",
+        "province": "La Plata",
+        "name": "Julio ALAK",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 38.34,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06434",
+        "province": "Lanús",
+        "name": "Julián ALVAREZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 44.62,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06448",
+        "province": "Laprida",
+        "name": "Alfredo FISHER",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 48.39,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06455",
+        "province": "Las Flores",
+        "name": "Alberto GELENÉ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 49.73,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06462",
+        "province": "Leandro N. Alem",
+        "name": "Carlos FERRARIS",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 51.57,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06466",
+        "province": "Lezama",
+        "name": "Arnaldo HARISPE",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 53.12,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06469",
+        "province": "Lincoln",
+        "name": "Salvador SERENAL",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 47.95,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06476",
+        "province": "Lobería",
+        "name": "Pablo Javier BARRENA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 59.62,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06483",
+        "province": "Lobos",
+        "name": "Jorge ETCHEVERRY",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 43.49,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06490",
+        "province": "Lomas de Zamora",
+        "name": "Federico OTERMIN",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 49.82,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06497",
+        "province": "Luján",
+        "name": "Leonardo BOTO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 58.63,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06505",
+        "province": "Magdalena",
+        "name": "Lisandro HOURCADE",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 42.08,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06511",
+        "province": "Maipú",
+        "name": "Matías RAPPALLINI",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 47.39,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06515",
+        "province": "Malvinas Argentinas",
+        "name": "Leonardo NARDINI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 59.95,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06518",
+        "province": "Mar Chiquita",
+        "name": "Walter WISCHNIVETZKY",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 50.31,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06525",
+        "province": "Marcos Paz",
+        "name": "Ricardo CURUTCHET",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 42.82,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06532",
+        "province": "Mercedes",
+        "name": "Juan USTARROZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 52.79,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06539",
+        "province": "Merlo",
+        "name": "Gustavo MENÉNDEZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 43.21,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06553",
+        "province": "Monte Hermoso",
+        "name": "Hernán ARRANZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 65.73,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06560",
+        "province": "Moreno",
+        "name": "Mariel FERNÁNDEZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 57.53,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06568",
+        "province": "Morón",
+        "name": "Lucas GHI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 43.79,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06574",
+        "province": "Navarro",
+        "name": "Facundo DIZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 39.14,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06581",
+        "province": "Necochea",
+        "name": "Arturo ROJAS",
+        "ticket": "NUEVA NECOCHEA",
+        "family": "Otros espacios",
+        "share": 49.48,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06588",
+        "province": "9 de Julio",
+        "name": "Maria José GENTILE",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 49.65,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06595",
+        "province": "Olavarría",
+        "name": "Maximiliano WESNER",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 41.43,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06602",
+        "province": "Patagones",
+        "name": "Ricardo MARINO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 40.7,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06609",
+        "province": "Pehuajó",
+        "name": "Pablo ZURRO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 48.77,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06616",
+        "province": "Pellegrini",
+        "name": "Sofia Magdalena GAMBIER",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 51.78,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06623",
+        "province": "Pergamino",
+        "name": "Javier MARTÍNEZ",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 40.54,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06630",
+        "province": "Pila",
+        "name": "Sebastián WALKER",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 67.17,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06638",
+        "province": "Pilar",
+        "name": "Federico ACHAVAL",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 57.42,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06644",
+        "province": "Pinamar",
+        "name": "Juan Manuel IBARGUREN",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 37.38,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06648",
+        "province": "Presidente Perón",
+        "name": "Blanca CANTERO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 51.32,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06651",
+        "province": "Puán",
+        "name": "Diego Alejandro REYES",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 45.4,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06655",
+        "province": "Punta Indio",
+        "name": "David ANGUEIRA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 45.41,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06658",
+        "province": "Quilmes",
+        "name": "Mayra MENDOZA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 50.84,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06665",
+        "province": "Ramallo",
+        "name": "Mauro POLETTI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 43.45,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06672",
+        "province": "Rauch",
+        "name": "Maximiliano SUESCUN",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 49.0,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06679",
+        "province": "Rivadavia",
+        "name": "Juan Alberto MARTINEZ",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 51.76,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06686",
+        "province": "Rojas",
+        "name": "Román BOUVIER",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 53.09,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06693",
+        "province": "Roque Pérez",
+        "name": "Maximiliano SCIAINI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 52.29,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06700",
+        "province": "Saavedra",
+        "name": "Matias NEBOT",
+        "ticket": "TODOS POR SAAVEDRA",
+        "family": "Otros espacios",
+        "share": 37.64,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06707",
+        "province": "Saladillo",
+        "name": "José Luis SALOMÓN",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 46.47,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06721",
+        "province": "Salliqueló",
+        "name": "Ariel Horacio SUCCURRO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 49.42,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06714",
+        "province": "Salto",
+        "name": "Ricardo ALESSANDRO",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 52.56,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06728",
+        "province": "San Andrés de Giles",
+        "name": "Miguel GESULADI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.39,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06735",
+        "province": "San Antonio de Areco",
+        "name": "Francisco RATTO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 47.13,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06742",
+        "province": "San Cayetano",
+        "name": "Miguel Ángel GARGAGLIONE",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 57.46,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06749",
+        "province": "San Fernando",
+        "name": "Juan Francisco ANDREOTTI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 57.25,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06756",
+        "province": "San Isidro",
+        "name": "Ramón LANÚS",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 48.45,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06760",
+        "province": "San Miguel",
+        "name": "Jaime MÉNDEZ",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 47.94,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06547",
+        "province": "Monte",
+        "name": "José CASTRO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 52.76,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06763",
+        "province": "San Nicolás",
+        "name": "Ismael Santiago PASSAGLIA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 42.35,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06770",
+        "province": "San Pedro",
+        "name": "Cecilo SALAZAR",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 37.28,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06778",
+        "province": "San Vicente",
+        "name": "Nicolas MANTEGAZZA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 67.1,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06784",
+        "province": "Suipacha",
+        "name": "Juan Luis MANCINI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.4,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06791",
+        "province": "Tandil",
+        "name": "Miguel Angel LUNGHI",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 43.96,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06798",
+        "province": "Tapalqué",
+        "name": "Gustavo COCCONI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 47.61,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06805",
+        "province": "Tigre",
+        "name": "Julio ZAMORA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 50.27,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06812",
+        "province": "Tordillo",
+        "name": "Héctor OLIVERA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 51.82,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06819",
+        "province": "Tornquist",
+        "name": "Sergio BORDONI",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 42.85,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06826",
+        "province": "Trenque Lauquen",
+        "name": "Francisco RECOULAT",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 50.58,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06833",
+        "province": "Tres Arroyos",
+        "name": "Pablo Humberto GARATE",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 34.54,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06840",
+        "province": "Tres de Febrero",
+        "name": "Diego VALENZUELA",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 46.89,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06847",
+        "province": "Tres Lomas",
+        "name": "Luciano O. SPINOLO SAYAGO",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 52.24,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06854",
+        "province": "25 de Mayo",
+        "name": "Ramiro EGÜEN",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 42.36,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06861",
+        "province": "Vicente López",
+        "name": "Soledad Martínez",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 49.88,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06868",
+        "province": "Villa Gesell",
+        "name": "Gustavo BARRERA",
+        "ticket": "UNION POR LA PATRIA",
+        "family": "Unión por la Patria",
+        "share": 44.3,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06875",
+        "province": "Villarino",
+        "name": "Carlos BEVILACQUA",
+        "ticket": "ACCION POR VILLARINO",
+        "family": "Otros espacios",
+        "share": 32.9,
+        "source": "https://gba.gob.ar/municipios"
+      },
+      {
+        "id": "06882",
+        "province": "Zárate",
+        "name": "Marcelo MATZKIN",
+        "ticket": "JUNTOS POR EL CAMBIO",
+        "family": "Juntos por el Cambio",
+        "share": 42.39,
+        "source": "https://gba.gob.ar/municipios"
+      }
+    ]
+  }
 }
