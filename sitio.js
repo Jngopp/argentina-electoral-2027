@@ -19,6 +19,7 @@ const names = {
 const sections = {
   observatorio: "Observatorio",
   encuestas: "Encuestas",
+  poder: "Mapa del poder",
   inicio: "Atlas electoral",
   personas: "Precandidaturas",
   agenda: "Calendario",
@@ -233,6 +234,7 @@ function hideGuide() {
   $("hint")?.remove();
 }
 const steps = [
+  ["Consultá el poder político", "En Mapa del poder vas a encontrar bloques, hemiciclos, autoridades territoriales, corrientes y vínculos documentados. Seleccioná bloques para sumar sus bancas.", "poder"],
   ["Seguí la actualidad", "La portada reúne el calendario, los hitos institucionales y los últimos sondeos. En Encuestas podés filtrar escenarios, comparar fichas y cargar tus propios estudios.", "encuestas"],
   [
     "Elegí una jurisdicción",
@@ -346,6 +348,7 @@ function render() {
   ({
     observatorio: observatory,
     encuestas: pollsPage,
+    poder: powerPage,
     inicio: atlas,
     personas: directory,
     agenda: agenda,
@@ -1323,11 +1326,12 @@ function directory() {
     subtitle(
       "Relevamiento de prensa · " + modes[J],
       "Precandidaturas",
-      "Consultá qué dijo cada persona, quién la impulsó y qué publicó el medio. Corte del 22 de diciembre de 2026. Cobertura parcial.",
+      "Consultá declaraciones, respaldos y menciones con sus fuentes. En Nación se incluyen cargos provinciales del interior. Corte: 22/12/2026. Cobertura parcial.",
     ) +
     '<div class="tools">' +
     text("q", "Buscar persona o espacio") +
     sel("position", "Cargo", vals("cargo")) +
+    sel("district", "Distrito", Object.fromEntries([["","Todos"],...Object.keys(vals("distrito")).filter(Boolean).map(k=>[k,k])])) +
     sel("party", "Espacio", vals("partido")) +
     sel("status", "Último estado", vals("estado")) +
     '<button id="clear">Limpiar</button></div><div id="dir"></div>';
@@ -1339,6 +1343,7 @@ function directory() {
         ) &&
         [
           ["position", "cargo"],
+          ["district", "distrito"],
           ["party", "partido"],
           ["status", "estado"],
         ].every(([id, k]) => !$(id).value || $(id).value === x[k]),

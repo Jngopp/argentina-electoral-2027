@@ -1,6 +1,6 @@
 "use strict";
 const Polls = (() => {
-  const residual = new Set(["Indecisos","Blanco/nulo","Otros","No sabe","No contesta","Sin definir"]);
+  const residual = new Set(["Indecisos","Blanco/nulo","Otros","No sabe","No contesta","Sin definir","No voy a votar","Ninguno","Blanco/abstención"]);
   const day = 864e5;
   const keys = p => Object.keys(p.values).filter(k => !residual.has(k)).sort();
   const total = p => Object.values(p.values).reduce((s,v)=>s+v,0);
@@ -26,13 +26,14 @@ const Polls = (() => {
     if(Object.keys(v).length<2||Object.keys(v).length>50||total({values:v})>101) throw Error("Ingresá entre 2 y 50 opciones con una suma de hasta 101% (redondeos).");
     let source=typeof p.source==="string"?p.source.trim():"";
     if(source && (!/^https?:\/\//i.test(source)||source.length>1500)) throw Error("La fuente debe ser una URL HTTP(S).");
-    return {id:label(p.id,"identificador",100),j:p.j,office:p.office,scenario:label(p.scenario,"escenario"),firm:label(p.firm,"consultora"),start:p.start,end:p.end,n:optional(p.n,1,10000000,true),moe:optional(p.moe,0.01,100),confidence:optional(p.confidence,1,100),method:label(p.method||"No informado","método",500),design:["probabilístico","no probabilístico","no informado"].includes(p.design)?p.design:"no informado",source,values:v,note:String(p.note||"").slice(0,1500),basis:p.basis,kind:String(p.kind||"Propia").slice(0,60)};
+    return {id:label(p.id,"identificador",100),j:p.j,office:p.office,scenario:label(p.scenario,"escenario"),firm:label(p.firm,"consultora"),start:p.start,end:p.end,n:optional(p.n,1,10000000,true),moe:optional(p.moe,0.01,100),confidence:optional(p.confidence,1,100),method:label(p.method||"No informado","método",500),design:["probabilístico","no probabilístico","no informado"].includes(p.design)?p.design:"no informado",source,values:v,note:String(p.note||"").slice(0,1500),basis:p.basis,datePrecision:p.datePrecision==="month"?"month":"day",kind:String(p.kind||"Propia").slice(0,60)};
   }
   function comparable(p){
     const runoff=p.scenario.startsWith("Balotaje · ")&&keys(p).length===2;
     return runoff || (total(p)>=98 && total(p)<=101 && !Object.hasOwn(p.values,"Otros"));
   }
   function aggregate(rows, weighted=true, windowDays=90) {
+    rows=rows.filter(p=>p.datePrecision!=="month");
     if(!rows.length) return null;
     // Do not pool incompatible jurisdictions, questions, bases, or offers.
     const sig=p=>JSON.stringify([p.j,p.office,p.scenario,p.basis,keys(p)]);
@@ -55,6 +56,37 @@ const Polls = (() => {
     }).sort((a,b)=>b.mean-a.mean);
     return {entries,count:selected.length,last:new Date(last).toISOString().slice(0,10),selected,weights:weights.map(w=>w/wsum),missingMargin:selected.filter(p=>p.moe===null).length};
   }
-  return {validate,aggregate,keys,total,residual};
+  const signature=p=>JSON.stringify([p.j,p.office,p.scenario,p.basis,keys(p)]);
+  function trendGroups(rows){
+    const groups=new Map();
+    for(const p of rows){
+      if(p.datePrecision==="month"||!comparable(p))continue;
+      let sig=signature(p);if(!groups.has(sig))groups.set(sig,[]);groups.get(sig).push(p);
+    }
+    return [...groups.values()].filter(g=>new Set(g.map(p=>p.end)).size>=3).sort((a,b)=>b.length-a.length);
+  }
+  // Local linear regression on time. Fit a tricube neighborhood with adaptive
+  // bandwidth, capped sample weights and firm-level normalization.
+  function trend(rows,k,bandwidth=45){
+    const a=rows.filter(p=>Object.hasOwn(p.values,k)&&p.datePrecision!=="month")
+      .map(p=>({t:Date.parse(p.end)/day,v:p.values[k],n:p.n||1000,f:p.firm.toLowerCase().trim()})).sort((a,b)=>a.t-b.t);
+    const dates=[...new Set(a.map(p=>p.t))];
+    if(dates.length<3)return [];
+    const start=dates[0],end=dates.at(-1),N=Math.min(300,Math.max(40,Math.ceil(end-start))),out=[];
+    for(let i=0;i<=N;i++){
+      const t=start+(end-start)*i/N;
+      const dist=dates.map(x=>Math.abs(x-t)).sort((a,b)=>a-b);
+      if(dist[0]>bandwidth){out.push(null);continue;}
+      const h=Math.max(bandwidth,dist[2]*1.15+0.01);
+      const local=a.map(p=>({...p,d:p.t-t,w:Math.pow(Math.max(0,1-Math.pow(Math.abs(p.t-t)/h,3)),3)*Math.sqrt(Math.min(4000,p.n)/1000)})).filter(p=>p.w>0);
+      const firms=new Map();for(const p of local) firms.set(p.f,(firms.get(p.f)||0)+1);
+      let s0=0,s1=0,s2=0,y0=0,y1=0;
+      for(const p of local){const w=p.w/Math.sqrt(firms.get(p.f));s0+=w;s1+=w*p.d;s2+=w*p.d*p.d;y0+=w*p.v;y1+=w*p.d*p.v;}
+      const den=s0*s2-s1*s1,mean=den>1e-9?(s2*y0-s1*y1)/den:y0/s0;
+      out.push({t:t*day,v:Math.max(0,Math.min(100,mean))});
+    }
+    return out;
+  }
+  return {validate,aggregate,keys,total,residual,trendGroups,trend};
 })();
 if(typeof module!=="undefined") module.exports=Polls;

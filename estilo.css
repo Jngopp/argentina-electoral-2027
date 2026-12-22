@@ -1108,3 +1108,29 @@ footer button {
 .pollformgrid{grid-template-columns:1fr}
 }
 @media(max-width:420px){.obslinks{grid-template-columns:1fr}.obshero .flex{align-items:flex-start}.pollsummary strong{font-size:18px}}
+
+/* Atlas del poder · edición 2.1 */
+.power-nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}
+.power-nav button[aria-pressed=true]{background:#153c58;color:#fff;border-color:#153c58}
+.power-paper{margin-bottom:18px}
+.power-chamber{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(350px,1.15fr);gap:24px;align-items:start}
+.power-hemi svg{display:block;width:100%;max-height:280px;margin:auto}
+.power-key{text-align:center;display:grid;gap:4px;margin:4px 0 14px}.power-key strong{font-size:1.7rem;color:#153c58}
+.power-key span{font-size:.83rem;color:#526779}
+.power-stack{height:16px;display:flex;border-radius:5px;overflow:hidden}
+.power-threshold{background:#eef4f5;border:1px solid #dbe5e7;border-radius:7px;padding:16px;margin:18px 0 8px}
+.power-sum{display:flex;justify-content:space-between;align-items:baseline}.power-sum strong{font-size:1.6rem;color:#153c58}
+.power-meter{height:12px;position:relative;background:#d9e4e6;border-radius:3px;margin:11px 0}
+.power-meter i{display:block;background:#317c9d;height:100%;border-radius:3px}.power-meter em{position:absolute;height:20px;width:2px;background:#173a53;top:-4px}
+.power-block{display:grid;grid-template-columns:minmax(135px,1fr) 68px 32px 53px auto;align-items:center;gap:6px;border-bottom:1px solid #e0e5e5;padding:8px 0;font-size:.87rem}
+.power-block label{margin:0;gap:5px;display:flex;align-items:center}.power-block button{padding:4px 7px;font-size:.75rem}.power-block small{color:#61737e;text-align:right}.power-block b{text-align:right}
+.power-blockbar{height:8px;background:#edf0ef;border-radius:3px;overflow:hidden}.power-blockbar i{display:block;height:100%;min-width:2px}
+.power-atlas #map{height:490px}.power-gov-detail{border-left:3px solid #378caf;background:#eef4f5;padding:13px;margin-top:12px}.power-gov-detail h3{margin:5px 0}.power-gov-detail p{margin:5px 0}
+.power-gov-list{display:grid;gap:4px;max-height:340px;overflow:auto;margin:12px 0}
+.power-gov-list button{display:flex;gap:5px;align-items:center;text-align:left;background:#fffdf8;border-color:#e3e7e8;padding:7px 8px}.power-gov-list button small{margin-left:auto;text-align:right;color:#536575}.power-gov-list button.active{border-color:#337b9f;background:#e6f0f5}
+.power-actors{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:13px}
+.power-actor{border:1px solid #dedfdb;border-left:4px solid var(--family);border-radius:5px;background:#fffdf9;padding:14px}
+.power-actor h3{margin:7px 0;font-family:Georgia,serif;font-size:1.32rem}.power-actor b{font-size:.86rem}.power-actor p{font-size:.91rem}
+.power-relation{border-bottom:1px solid #dce1e2;padding:18px 0}.power-relation time{font-size:.82rem;color:#526b7d}.power-edge{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:9px 0}.power-edge b{padding:7px 12px;background:#edf3f4;border-radius:5px}.power-edge span{color:#47768e;font-size:1.2rem}
+@media(max-width:840px){.power-chamber{grid-template-columns:1fr}.power-block{grid-template-columns:minmax(120px,1fr) 65px 30px 45px auto}}
+@media(max-width:480px){.power-block{grid-template-columns:minmax(110px,1fr) 42px 27px 39px auto;font-size:.78rem}.power-atlas #map{height:390px}}

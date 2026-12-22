@@ -1,0 +1,1637 @@
+{
+  "updated": "2026-12-22",
+  "chambers": [
+    {
+      "j": "N",
+      "name": "Cámara de Diputados",
+      "total": 257,
+      "cut": "16/12/2026",
+      "blocks": [
+        {
+          "name": "La Libertad Avanza",
+          "seats": 94
+        },
+        {
+          "name": "Unión por la Patria",
+          "seats": 92
+        },
+        {
+          "name": "Provincias Unidas",
+          "seats": 18
+        },
+        {
+          "name": "PRO",
+          "seats": 12
+        },
+        {
+          "name": "Argentina Federal",
+          "seats": 9
+        },
+        {
+          "name": "UCR",
+          "seats": 6
+        },
+        {
+          "name": "Elijo Catamarca",
+          "seats": 3
+        },
+        {
+          "name": "Independencia",
+          "seats": 3
+        },
+        {
+          "name": "Primero San Luis",
+          "seats": 2
+        },
+        {
+          "name": "PTS",
+          "seats": 2
+        },
+        {
+          "name": "Coalición Cívica",
+          "seats": 2
+        },
+        {
+          "name": "Encuentro Federal",
+          "seats": 2
+        },
+        {
+          "name": "MID",
+          "seats": 2
+        },
+        {
+          "name": "Producción y Trabajo",
+          "seats": 2
+        },
+        {
+          "name": "Adelante Buenos Aires",
+          "seats": 1
+        },
+        {
+          "name": "Cambia Tucumán",
+          "seats": 1
+        },
+        {
+          "name": "Izquierda Socialista",
+          "seats": 1
+        },
+        {
+          "name": "Coherencia",
+          "seats": 1
+        },
+        {
+          "name": "Partido Obrero",
+          "seats": 1
+        },
+        {
+          "name": "Defendamos Córdoba",
+          "seats": 1
+        },
+        {
+          "name": "Por Santa Cruz",
+          "seats": 1
+        },
+        {
+          "name": "La Neuquinidad",
+          "seats": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Votación nominal · registro replicado",
+          "url": "https://main.d1tzq5sz5wno18.amplifyapp.com/nacional/congreso/votaciones/bc9f7412-c42a-41df-b31e-269fe66b8684"
+        },
+        {
+          "label": "Nómina oficial HCDN",
+          "url": "https://www.hcdn.gob.ar/diputados/"
+        }
+      ],
+      "note": "Reconstrucción por bloque del registro de votación; incluye ausentes.",
+      "members": []
+    },
+    {
+      "j": "N",
+      "name": "Senado de la Nación",
+      "total": 72,
+      "cut": "01/11/2026; contraste 17/12",
+      "blocks": [
+        {
+          "name": "Justicialista",
+          "seats": 22
+        },
+        {
+          "name": "La Libertad Avanza",
+          "seats": 21
+        },
+        {
+          "name": "UCR",
+          "seats": 10
+        },
+        {
+          "name": "Convicción Federal",
+          "seats": 3
+        },
+        {
+          "name": "Frente PRO",
+          "seats": 3
+        },
+        {
+          "name": "Frente Cívico por Santiago",
+          "seats": 2
+        },
+        {
+          "name": "Movere Santa Cruz",
+          "seats": 2
+        },
+        {
+          "name": "Movimiento por Misiones",
+          "seats": 2
+        },
+        {
+          "name": "Provincias Unidas",
+          "seats": 2
+        },
+        {
+          "name": "Despierta Chubut",
+          "seats": 1
+        },
+        {
+          "name": "Independencia",
+          "seats": 1
+        },
+        {
+          "name": "Justicia Social Federal",
+          "seats": 1
+        },
+        {
+          "name": "La Neuquinidad",
+          "seats": 1
+        },
+        {
+          "name": "Primero los Salteños",
+          "seats": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Dipudata · bloques",
+          "url": "https://dipudata.com/congreso/bloques"
+        },
+        {
+          "label": "El Legislador Digital · relevamiento del Senado",
+          "url": "https://ellegisladordigital.com/congreso/senado"
+        },
+        {
+          "label": "Senado de la Nación",
+          "url": "https://www.senado.gob.ar/senadores/listados/listaSenadoRes"
+        }
+      ],
+      "note": "Corte de bloques de noviembre, principales tamaños contrastados en diciembre; no es sincronización en vivo.",
+      "members": []
+    },
+    {
+      "j": "C",
+      "name": "Legislatura de la Ciudad",
+      "total": 60,
+      "cut": "Consulta 22/12/2026",
+      "blocks": [
+        {
+          "name": "Fuerza por Buenos Aires",
+          "seats": 20
+        },
+        {
+          "name": "La Libertad Avanza",
+          "seats": 14
+        },
+        {
+          "name": "Vamos por más",
+          "seats": 12
+        },
+        {
+          "name": "Confianza y Desarrollo",
+          "seats": 6
+        },
+        {
+          "name": "Ciudadanos Unidos / UCR",
+          "seats": 5
+        },
+        {
+          "name": "FIT / PO",
+          "seats": 2
+        },
+        {
+          "name": "Transformación",
+          "seats": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legislatura · bloques oficiales",
+          "url": "https://www.legislatura.gob.ar/seccion/bloques.html"
+        },
+        {
+          "label": "Autoridades",
+          "url": "https://www.legislatura.gob.ar/seccion/autoridades.html"
+        }
+      ],
+      "note": "",
+      "members": []
+    },
+    {
+      "j": "P",
+      "name": "Cámara de Diputados bonaerense",
+      "total": 92,
+      "cut": "Consulta 22/12/2026",
+      "blocks": [
+        {
+          "name": "Unión por la Patria",
+          "seats": 39
+        },
+        {
+          "name": "La Libertad Avanza",
+          "seats": 19
+        },
+        {
+          "name": "PRO",
+          "seats": 11
+        },
+        {
+          "name": "Unión y Libertad",
+          "seats": 5
+        },
+        {
+          "name": "Coalición Cívica",
+          "seats": 3
+        },
+        {
+          "name": "UCR + Cambio Federal",
+          "seats": 3
+        },
+        {
+          "name": "Nuevos Aires",
+          "seats": 3
+        },
+        {
+          "name": "UCR",
+          "seats": 3
+        },
+        {
+          "name": "Derecha Popular",
+          "seats": 2
+        },
+        {
+          "name": "Espacio Abierto - Hechos",
+          "seats": 2
+        },
+        {
+          "name": "PTS - FIT",
+          "seats": 1
+        },
+        {
+          "name": "Izquierda Socialista - FITU",
+          "seats": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nómina oficial por bloque",
+          "url": "https://www.hcdiputados-ba.gov.ar/?page=diputados&search=seccionBloques"
+        }
+      ],
+      "note": "Nómina de autoridades legislativas; los datos ausentes no se imputan.",
+      "members": [
+        {
+          "name": "ACERBO ESTEBAN ALEJANDRO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "DAIREAUX"
+        },
+        {
+          "name": "ALONSO SOLEDAD ANTONIA",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "CAMPANA"
+        },
+        {
+          "name": "ALVADO MAITE MILAGROS",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "BAHÍA BLANCA"
+        },
+        {
+          "name": "ARCHANCO JUAN ARIEL",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "LA PLATA"
+        },
+        {
+          "name": "BALOR ANA LUZ",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "TRES DE FEBRERO"
+        },
+        {
+          "name": "BARREIRO ROMINA MELISA",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "AVELLANEDA"
+        },
+        {
+          "name": "BASUALDO MARCELA MARÍA AMELIA",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "sAN MIGUEL DEL MONTE"
+        },
+        {
+          "name": "CASCALLARES MARIANO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "ALMIRANTE BROWN"
+        },
+        {
+          "name": "DE JESUS JUAN PABLO",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "LA COSTA"
+        },
+        {
+          "name": "DI CESARE GERMAN",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "GRAL. ALVARADO"
+        },
+        {
+          "name": "DICHIARA ENRIQUE ALEJANDRO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "MONTE HERMOSO"
+        },
+        {
+          "name": "ESLAIMAN HECTOR RUBEN",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "SAN MARTIN"
+        },
+        {
+          "name": "FLORES YANZ EVELYN MARLEN",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "SAN NICOLAS"
+        },
+        {
+          "name": "GALVÁN JOSÉ RENALDO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "LA MATANZA"
+        },
+        {
+          "name": "GUERRERA ALEXIS",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "GRAL. PINTO"
+        },
+        {
+          "name": "GUZZO VIVIANA RAQUEL",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "GENERAL VIAMONTE"
+        },
+        {
+          "name": "IAÑEZ LUCÍA",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "LA PLATA"
+        },
+        {
+          "name": "LANDIVAR MARÍA MERCEDES",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "olavarria"
+        },
+        {
+          "name": "LIMONE MARÍA EVA",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "LOMAS DE ZAMORA"
+        },
+        {
+          "name": "LISSALDE RICARDO",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "SALADILLO"
+        },
+        {
+          "name": "MALPELI JUAN MARTÍN",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "LA PLATA"
+        },
+        {
+          "name": "MENDOZA MAYRA SOLEDAD",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "QUILMES"
+        },
+        {
+          "name": "MORENO LEONARDO JOSÉ",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "escobar"
+        },
+        {
+          "name": "NANNI DIEGO EDUARDO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "EXALTAC. DE LA CRUZ"
+        },
+        {
+          "name": "NARDINI MARIA SILVINA",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": ""
+        },
+        {
+          "name": "OLIVETTO MICAELA EDITH",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "CHACABUCO"
+        },
+        {
+          "name": "PADULO LUCIANA",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "PUGLELLI CARLOS JAVIER",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "SAN ANDRES DE GILES"
+        },
+        {
+          "name": "RASQUETTI AYELÉN ITATÍ",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "CAÑUELAS"
+        },
+        {
+          "name": "RECALDE MARGARITA ALEJANDRA",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "ITUZAINGÓ"
+        },
+        {
+          "name": "RODRIGUEZ ALBERTI JORGE MARTÍN",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "HURLINGAM"
+        },
+        {
+          "name": "ROMERO CINTIA VERONICA",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "GENERAL PUEYRREDON"
+        },
+        {
+          "name": "ROSSI JOSE IGNACIO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2027",
+          "district": "CHASCOMUS"
+        },
+        {
+          "name": "SAAVEDRA MARÍA NOELIA",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "MORENO"
+        },
+        {
+          "name": "VANNELLI SOFÍA",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "VICENTE LOPEZ"
+        },
+        {
+          "name": "VAZQUEZ ROBERTO RAMÓN",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "SAN VICENTE"
+        },
+        {
+          "name": "VIVONA LUIS OMAR",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029",
+          "district": "MALVINAS ARGENTINAS"
+        },
+        {
+          "name": "ZURRO AVELINO RICARDO",
+          "block": "Unión por la Patria",
+          "mandate": "2023-2027",
+          "district": "PEHUAJÓ"
+        },
+        {
+          "name": "ABONJO GASTÓN ANDRÉS",
+          "block": "Derecha Popular",
+          "mandate": "2023-2027",
+          "district": "MAR DEL PLATA"
+        },
+        {
+          "name": "ADORNI FRANCISCO JORGE",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "LA PLATA"
+        },
+        {
+          "name": "ALESSI BLANCA ELIDA",
+          "block": "Unión y Libertad",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "ARISTI GRISELDA MIRIAN",
+          "block": "La Libertad Avanza",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "BLANCO NATALIA MIRIAM",
+          "block": "PRO",
+          "mandate": "2025-2029",
+          "district": "ZARATE"
+        },
+        {
+          "name": "BONDARENKO MAXIMILIANO IVÁN",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "FLORENCIO VARELA"
+        },
+        {
+          "name": "BONTEMPO LETICIA INÉS",
+          "block": "PRO",
+          "mandate": "2025-2029",
+          "district": "ALMIRANTE BROWN"
+        },
+        {
+          "name": "BRAGA ROMINA NATALÍ",
+          "block": "Coalición Cívica",
+          "mandate": "2023-2027",
+          "district": "tandil"
+        },
+        {
+          "name": "BUGALLO DI PRINZIO LUCIANO DAVID",
+          "block": "Coalición Cívica",
+          "mandate": "2023-2027",
+          "district": "GRAL. ARENALES"
+        },
+        {
+          "name": "BUSTOS MARÍA PAULA",
+          "block": "PRO",
+          "mandate": "2025-2029",
+          "district": "PERGAMINO"
+        },
+        {
+          "name": "CALVELLA GERALDINE",
+          "block": "La Libertad Avanza",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "CIVALE MATÍAS RAÚL",
+          "block": "UCR + Cambio Federal",
+          "mandate": "2023-2027",
+          "district": "TANDIL"
+        },
+        {
+          "name": "COITINHO MARIA FERNANDA",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": ""
+        },
+        {
+          "name": "COLUGNATTI ORIANA",
+          "block": "La Libertad Avanza",
+          "mandate": "2023-2027",
+          "district": "TRES DE FEBRERO"
+        },
+        {
+          "name": "CORVINO ANALÍA ESTER",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "SAN PEDRO"
+        },
+        {
+          "name": "ENDERE MARTÍN JULIÁN",
+          "block": "PRO",
+          "mandate": "2023-2027",
+          "district": "OLAVARRÍA"
+        },
+        {
+          "name": "FERNÁNDEZ MARIA LAURA",
+          "block": "Unión y Libertad",
+          "mandate": "2023-2027",
+          "district": "Tigre"
+        },
+        {
+          "name": "FORCHIERI AGUSTÍN",
+          "block": "PRO",
+          "mandate": "2023-2027",
+          "district": "PILAR"
+        },
+        {
+          "name": "GAY HECTOR NORBERTO",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "BAHIA BLANCA"
+        },
+        {
+          "name": "JALIL TOLEDO MARÍA SALOMÉ",
+          "block": "Unión y Libertad",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "LIBERMAN OSCAR EDUARDO",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "BAHIA BLANCA"
+        },
+        {
+          "name": "LUAYZA TRONCOZO CARLOS FABIÁN",
+          "block": "Nuevos Aires",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "MATEUCCI IGNACIO FERNANDO",
+          "block": "Espacio Abierto - Hechos",
+          "mandate": "2025-2029",
+          "district": "SAN NICOLAS"
+        },
+        {
+          "name": "MINNAARD PRISCILA",
+          "block": "UCR",
+          "mandate": "2025-2029",
+          "district": "CORONEL DORREGO"
+        },
+        {
+          "name": "MIRANDA VALENTIN",
+          "block": "UCR",
+          "mandate": "2023-2027",
+          "district": "TRENQUE LAUQUEN"
+        },
+        {
+          "name": "MORILLO PABLO EZEQUIEL",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "CAPITAN SARMIENTO"
+        },
+        {
+          "name": "ONTIVEROS ALBERTO LUIS",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "LA MATANZA"
+        },
+        {
+          "name": "PANNELLI CARLA",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "BAHIA BLANCA"
+        },
+        {
+          "name": "PASSAGLIA MANUEL",
+          "block": "Espacio Abierto - Hechos",
+          "mandate": "2025-2029",
+          "district": ""
+        },
+        {
+          "name": "POMPONIO SOFÍA",
+          "block": "La Libertad Avanza",
+          "mandate": "2023-2027",
+          "district": "GRAL. PUEYRREDÓN"
+        },
+        {
+          "name": "QUINTERO CHASMAN JULIETA ELISABET",
+          "block": "PRO",
+          "mandate": "2025-2029",
+          "district": "LA PLATA"
+        },
+        {
+          "name": "RETAMOSO MARÍA FLORENCIA",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "ALMIRANTE BROWN"
+        },
+        {
+          "name": "RICCHINI MARIA LAURA",
+          "block": "PRO",
+          "mandate": "2023-2027",
+          "district": "JUNIN"
+        },
+        {
+          "name": "ROMANO VIVIANA YOLANDA",
+          "block": "Nuevos Aires",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "ROMO AGUSTÍN",
+          "block": "La Libertad Avanza",
+          "mandate": "2023-2027",
+          "district": "SAN MIGUEL"
+        },
+        {
+          "name": "ROVELLO FERNANDO",
+          "block": "PRO",
+          "mandate": "2023-2027",
+          "district": "PEHUAJO"
+        },
+        {
+          "name": "SABAT SABRINA INÉS",
+          "block": "Unión y Libertad",
+          "mandate": "2023-2027",
+          "district": ""
+        },
+        {
+          "name": "SALLABERRY ANA RITA",
+          "block": "PRO",
+          "mandate": "2023-2027",
+          "district": "LUJAN"
+        },
+        {
+          "name": "SOTELO LARCHER NAHUEL",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "QUILMES"
+        },
+        {
+          "name": "SOTOLANO MARÍA ANGEL",
+          "block": "PRO",
+          "mandate": "2025-2029",
+          "district": "QUILMES"
+        },
+        {
+          "name": "VACCAREZZA MARÍA SILVINA",
+          "block": "UCR + Cambio Federal",
+          "mandate": "2023-2027",
+          "district": "ALBERTI"
+        },
+        {
+          "name": "VERA CHAVEZ TEODORO RAMÓN",
+          "block": "La Libertad Avanza",
+          "mandate": "2023-2027",
+          "district": "MORENO"
+        },
+        {
+          "name": "VITALE MARIELA SILVINA",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029",
+          "district": "BAHIA BLANCA"
+        },
+        {
+          "name": "CASTILLO CHRISTIAN",
+          "block": "PTS - FIT",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "TIGNANELLI FACUNDO",
+          "block": "Unión por la Patria",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "SCHLOTTHAUER MONICA LETICIA",
+          "block": "Izquierda Socialista - FITU",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "CUERVO GUSTAVO SERGIO",
+          "block": "Nuevos Aires",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "ROZAS MARTÍN ADOLFO",
+          "block": "Unión y Libertad",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "LORDEN MARIA ALEJANDRA",
+          "block": "UCR",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "DE LEO JOSÉ ANDRÉS",
+          "block": "Coalición Cívica",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "RABINOVICH ALEJANDRO DANIEL",
+          "block": "PRO",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "ESPER ZAMAR JUAN JOSÉ",
+          "block": "Derecha Popular",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "GARCIARENA DIEGO RAÚL",
+          "block": "UCR + Cambio Federal",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "OSABA JUAN ESTEBAN",
+          "block": "La Libertad Avanza",
+          "mandate": "2025-2029"
+        }
+      ]
+    },
+    {
+      "j": "P",
+      "name": "Senado bonaerense",
+      "total": 46,
+      "cut": "Consulta 22/12/2026",
+      "blocks": [
+        {
+          "name": "Fuerza Patria",
+          "seats": 24
+        },
+        {
+          "name": "La Libertad Avanza",
+          "seats": 11
+        },
+        {
+          "name": "PRO",
+          "seats": 4
+        },
+        {
+          "name": "Unión y Libertad",
+          "seats": 3
+        },
+        {
+          "name": "Hechos - UCR Identidad",
+          "seats": 3
+        },
+        {
+          "name": "UCR",
+          "seats": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nómina oficial por bloque",
+          "url": "https://senado-ba.gov.ar/Senadores.aspx"
+        }
+      ],
+      "note": "La Secretaría Legislativa advierte que las bancas se están actualizando.",
+      "members": [
+        {
+          "name": "Arata, Valeria",
+          "block": "Fuerza Patria",
+          "district": "4º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Arietto, Maria Florencia",
+          "block": "La Libertad Avanza",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Balaudo, Analia",
+          "block": "La Libertad Avanza",
+          "district": "4º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Bambaci, Maria Luz",
+          "block": "La Libertad Avanza",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Bastida, Sabrina",
+          "block": "Fuerza Patria",
+          "district": "Capital",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Berni, Sergio Alejandro",
+          "block": "Fuerza Patria",
+          "district": "2º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Borgini, Pedro Francisco",
+          "block": "Fuerza Patria",
+          "district": "Capital",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Cabezas, Gonzalo",
+          "block": "La Libertad Avanza",
+          "district": "4º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Campbell, Alex",
+          "block": "PRO",
+          "district": "6º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Clark, Laura Magdalena",
+          "block": "Fuerza Patria",
+          "district": "2º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Coronel, Fernando Gabriel",
+          "block": "Fuerza Patria",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Curestis, Carlos Nicolas",
+          "block": "La Libertad Avanza",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Curi, Amira",
+          "block": "Fuerza Patria",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "De Urraza, Matias Miguel",
+          "block": "La Libertad Avanza",
+          "district": "5º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Diaz, Evelyn",
+          "block": "Fuerza Patria",
+          "district": "7º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Durán, Ayelén",
+          "block": "Fuerza Patria",
+          "district": "6º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Fagioli, Federico",
+          "block": "Fuerza Patria",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Feliú, Marcelo Enrique",
+          "block": "Fuerza Patria",
+          "district": "6º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Fiego, María Luján",
+          "block": "La Libertad Avanza",
+          "district": "5º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Galmarini, Malena",
+          "block": "Fuerza Patria",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "González Santalla, Emmanuel Severo",
+          "block": "Fuerza Patria",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Ishii, Mario Alberto",
+          "block": "Fuerza Patria",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Kikuchi, Carlos Francisco",
+          "block": "Unión y Libertad",
+          "district": "2º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Lago, German",
+          "block": "Fuerza Patria",
+          "district": "4º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Laurini, María Inés",
+          "block": "Fuerza Patria",
+          "district": "7º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Leguizamón Brown, Marcelo",
+          "block": "Hechos - UCR Identidad",
+          "district": "Capital",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Lopez, Roxana",
+          "block": "Fuerza Patria",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Macha, Monica Fernanda",
+          "block": "Fuerza Patria",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Martinez, Maria Cecilia",
+          "block": "La Libertad Avanza",
+          "district": "5º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Martinez, Maria Rosa",
+          "block": "Fuerza Patria",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Neumann, Nerina Daniela",
+          "block": "UCR",
+          "district": "6º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Olivera, Luciano Emanuel",
+          "block": "La Libertad Avanza",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Paredi, Jorge Alberto",
+          "block": "Fuerza Patria",
+          "district": "5º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Petrecca, Pablo Alexis",
+          "block": "PRO",
+          "district": "4º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Pisano, Marcos Emilio",
+          "block": "Fuerza Patria",
+          "district": "7º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Quintana , Natalia",
+          "block": "Hechos - UCR Identidad",
+          "district": "4º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Raverta, Maria Fernanda",
+          "block": "Fuerza Patria",
+          "district": "5º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Rico Zini, Juan Manuel",
+          "block": "PRO",
+          "district": "2º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Riva, Betina Clara",
+          "block": "La Libertad Avanza",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Santarelli, Adrián Carlos",
+          "block": "Fuerza Patria",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Schiavone, Jorge",
+          "block": "PRO",
+          "district": "3º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Subiza, Maria Emilia",
+          "block": "Hechos - UCR Identidad",
+          "district": "2º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Valenzuela, Diego",
+          "block": "La Libertad Avanza",
+          "district": "1º",
+          "mandate": "2025-2029"
+        },
+        {
+          "name": "Vargas, Sergio Raul",
+          "block": "Unión y Libertad",
+          "district": "6º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Ventura, Silvana Paola",
+          "block": "Unión y Libertad",
+          "district": "6º",
+          "mandate": "2023-2027"
+        },
+        {
+          "name": "Videla , Diego Alberto",
+          "block": "Fuerza Patria",
+          "district": "4º",
+          "mandate": "2025-2029"
+        }
+      ]
+    }
+  ],
+  "governors": [
+    {
+      "id": "02",
+      "province": "Ciudad Autónoma de Buenos Aires",
+      "name": "Jorge Macri",
+      "ticket": "PRO",
+      "family": "PRO"
+    },
+    {
+      "id": "06",
+      "province": "Buenos Aires",
+      "name": "Axel Kicillof",
+      "ticket": "Unión por la Patria",
+      "family": "Peronismo"
+    },
+    {
+      "id": "10",
+      "province": "Catamarca",
+      "name": "Raúl Jalil",
+      "ticket": "Unión por la Patria",
+      "family": "Peronismo"
+    },
+    {
+      "id": "14",
+      "province": "Córdoba",
+      "name": "Martín Llaryora",
+      "ticket": "Hacemos Unidos por Córdoba",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "18",
+      "province": "Corrientes",
+      "name": "Juan Pablo Valdés",
+      "ticket": "Vamos Corrientes",
+      "family": "Radicalismo"
+    },
+    {
+      "id": "22",
+      "province": "Chaco",
+      "name": "Leandro Zdero",
+      "ticket": "Juntos por el Cambio",
+      "family": "Radicalismo"
+    },
+    {
+      "id": "26",
+      "province": "Chubut",
+      "name": "Ignacio Torres",
+      "ticket": "Juntos por el Cambio",
+      "family": "PRO"
+    },
+    {
+      "id": "30",
+      "province": "Entre Ríos",
+      "name": "Rogelio Frigerio",
+      "ticket": "Juntos por el Cambio",
+      "family": "PRO"
+    },
+    {
+      "id": "34",
+      "province": "Formosa",
+      "name": "Gildo Insfrán",
+      "ticket": "Partido Justicialista",
+      "family": "Peronismo"
+    },
+    {
+      "id": "38",
+      "province": "Jujuy",
+      "name": "Carlos Sadir",
+      "ticket": "Frente Cambia Jujuy",
+      "family": "Radicalismo"
+    },
+    {
+      "id": "42",
+      "province": "La Pampa",
+      "name": "Sergio Ziliotto",
+      "ticket": "FREJUPA",
+      "family": "Peronismo"
+    },
+    {
+      "id": "46",
+      "province": "La Rioja",
+      "name": "Ricardo Quintela",
+      "ticket": "Unión por la Patria",
+      "family": "Peronismo"
+    },
+    {
+      "id": "50",
+      "province": "Mendoza",
+      "name": "Alfredo Cornejo",
+      "ticket": "Cambia Mendoza",
+      "family": "Radicalismo"
+    },
+    {
+      "id": "54",
+      "province": "Misiones",
+      "name": "Hugo Passalacqua",
+      "ticket": "Frente Renovador de la Concordia",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "58",
+      "province": "Neuquén",
+      "name": "Rolando Figueroa",
+      "ticket": "Comunidad",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "62",
+      "province": "Río Negro",
+      "name": "Alberto Weretilneck",
+      "ticket": "Juntos Somos Río Negro",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "66",
+      "province": "Salta",
+      "name": "Gustavo Sáenz",
+      "ticket": "Alianza de gobierno provincial",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "70",
+      "province": "San Juan",
+      "name": "Marcelo Orrego",
+      "ticket": "Unidos por San Juan",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "74",
+      "province": "San Luis",
+      "name": "Claudio Poggi",
+      "ticket": "Cambia San Luis",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "78",
+      "province": "Santa Cruz",
+      "name": "Claudio Vidal",
+      "ticket": "Por Santa Cruz",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "82",
+      "province": "Santa Fe",
+      "name": "Maximiliano Pullaro",
+      "ticket": "Unidos para Cambiar Santa Fe",
+      "family": "Radicalismo"
+    },
+    {
+      "id": "86",
+      "province": "Santiago del Estero",
+      "name": "Elías Suárez",
+      "ticket": "Frente Cívico",
+      "family": "Coalición provincial"
+    },
+    {
+      "id": "90",
+      "province": "Tucumán",
+      "name": "Osvaldo Jaldo",
+      "ticket": "Frente de Todos",
+      "family": "Peronismo"
+    },
+    {
+      "id": "94",
+      "province": "Tierra del Fuego",
+      "name": "Gustavo Melella",
+      "ticket": "FORJA / Unidos Hacemos Futuro",
+      "family": "Coalición provincial"
+    }
+  ],
+  "governorSources": [
+    {
+      "label": "Tu Provincia · autoridades provinciales",
+      "url": "https://tuprovincia.com/?historia=AR"
+    },
+    {
+      "label": "Dirección Nacional Electoral · resultados históricos",
+      "url": "https://www.argentina.gob.ar/dine/resultados-electorales"
+    }
+  ],
+  "actors": [
+    {
+      "j": [
+        "N",
+        "C",
+        "P"
+      ],
+      "family": "LLA",
+      "name": "La Libertad Avanza",
+      "kind": "Partido",
+      "figures": "Javier Milei · Karina Milei",
+      "note": "Conducción nacional y organización territorial; la oferta electoral de 2027 no está registrada.",
+      "source": "https://www.letrap.com.ar/politica/karina-milei-exige-orden-y-le-avisa-las-fuerzas-del-cielo-que-no-tendra-lugar-las-listas-n5428716",
+      "date": "2026-12-03"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "LLA",
+      "name": "Armado territorial de Karina Milei",
+      "kind": "Corriente",
+      "figures": "Karina Milei · Eduardo Menem · Martín Menem · Sebastián Pareja",
+      "note": "La prensa releva coordinación de listas provinciales y disputas por la integración de las fórmulas.",
+      "source": "https://www.letrap.com.ar/politica/las-once-provincias-donde-karina-milei-presentara-candidatos-nombres-y-grados-competencia-n5429100",
+      "date": "2026-12-17"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "LLA",
+      "name": "Las Fuerzas del Cielo",
+      "kind": "Corriente",
+      "figures": "Santiago Caputo · Agustín Romo",
+      "note": "Corriente interna del oficialismo; diferencias públicas en torno a candidaturas, no partido separado.",
+      "source": "https://www.letrap.com.ar/politica/karina-milei-exige-orden-y-le-avisa-las-fuerzas-del-cielo-que-no-tendra-lugar-las-listas-n5428716",
+      "date": "2026-12-03"
+    },
+    {
+      "j": [
+        "N",
+        "C",
+        "P"
+      ],
+      "family": "Peronismo",
+      "name": "Partido Justicialista / peronismo",
+      "kind": "Partido",
+      "figures": "Axel Kicillof · Cristina Fernández de Kirchner · Sergio Massa",
+      "note": "Espacio heterogéneo; no toda corriente peronista es jurídicamente el PJ.",
+      "source": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
+      "date": "2026-12-04"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "Peronismo",
+      "name": "Movimiento Derecho al Futuro",
+      "kind": "Corriente",
+      "figures": "Axel Kicillof · Gabriel Katopodis · Jorge Ferraresi",
+      "note": "Armado político de la gobernación bonaerense con proyección nacional.",
+      "source": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
+      "date": "2026-12-04"
+    },
+    {
+      "j": [
+        "N",
+        "P",
+        "C"
+      ],
+      "family": "Peronismo",
+      "name": "La Cámpora",
+      "kind": "Corriente",
+      "figures": "Máximo Kirchner · Eduardo de Pedro · Mayra Mendoza",
+      "note": "Organización política dentro del universo peronista; no equivale al bloque parlamentario.",
+      "source": "https://www.letrap.com.ar/politica/victoria-tolosa-paz-tambien-se-sube-la-carrera-la-gobernacion-y-camina-la-costa-la-paso-la-mira-n5429142",
+      "date": "2026-12-18"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "Peronismo",
+      "name": "Frente Renovador",
+      "kind": "Espacio político",
+      "figures": "Sergio Massa · Malena Galmarini",
+      "note": "Construcción propia dentro del arco peronista; negociación de candidaturas aún abierta.",
+      "source": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
+      "date": "2026-12-04"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "Peronismo",
+      "name": "Patria Grande / Argentina Humana",
+      "kind": "Espacio político",
+      "figures": "Juan Grabois",
+      "note": "Identidad política diferenciada dentro del campo opositor; lanzamiento de la postulación bonaerense.",
+      "source": "https://www.infobae.com/politica/2026/12/17/juan-grabois-lanzo-su-candidatura-a-gobernador-bonaerense-se-que-quiero-hacer-y-como-hacerlo/?outputType=amp-type",
+      "date": "2026-12-17"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "Peronismo",
+      "name": "Peronismo Federal",
+      "kind": "Corriente",
+      "figures": "Victoria Tolosa Paz · Guillermo Michel · Juan Manuel Olmos",
+      "note": "Armado en torno a una opción interna según cobertura periodística.",
+      "source": "https://www.letrap.com.ar/politica/victoria-tolosa-paz-tambien-se-sube-la-carrera-la-gobernacion-y-camina-la-costa-la-paso-la-mira-n5429142",
+      "date": "2026-12-18"
+    },
+    {
+      "j": [
+        "N",
+        "C",
+        "P"
+      ],
+      "family": "PRO",
+      "name": "Propuesta Republicana",
+      "kind": "Partido",
+      "figures": "Mauricio Macri · Jorge Macri · Cristian Ritondo",
+      "note": "Partido con gobiernos subnacionales y bloques diferenciados de LLA; acuerdos 2027 sin registro definitivo.",
+      "source": "https://eleconomista.com.ar/politica/jorge-macri-favorito-ciudad-acuerda-milei-n100564",
+      "date": "2026-12-16"
+    },
+    {
+      "j": [
+        "C"
+      ],
+      "family": "Otros",
+      "name": "Volvamos Buenos Aires",
+      "kind": "Espacio político",
+      "figures": "Horacio Rodríguez Larreta",
+      "note": "Espacio porteño diferenciado del PRO; la traducción parlamentaria debe leerse en la sección de bloques.",
+      "source": "https://www.legislatura.gob.ar/seccion/bloques.html",
+      "date": "2026-12-22"
+    },
+    {
+      "j": [
+        "N",
+        "C",
+        "P"
+      ],
+      "family": "UCR",
+      "name": "Unión Cívica Radical",
+      "kind": "Partido",
+      "figures": "Carlos Sadir · Alfredo Cornejo · Maximiliano Pullaro",
+      "note": "Diversidad territorial: diferentes alianzas y bloques según cámara y distrito.",
+      "source": "https://tn.com.ar/politica/2026/12/19/un-sector-de-la-ucr-busca-construir-una-tercera-alternativa-para-2027-y-reclama-una-convocatoria-partidaria/",
+      "date": "2026-12-19"
+    },
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "family": "UCR",
+      "name": "Sector por una tercera alternativa",
+      "kind": "Corriente",
+      "figures": "Ernesto Sanz · Mario Negri · Adolfo Stubrin",
+      "note": "Sector que reclama discusión partidaria para una alternativa nacional; no decisión partidaria definitiva.",
+      "source": "https://tn.com.ar/politica/2026/12/19/un-sector-de-la-ucr-busca-construir-una-tercera-alternativa-para-2027-y-reclama-una-convocatoria-partidaria/",
+      "date": "2026-12-19"
+    },
+    {
+      "j": [
+        "N"
+      ],
+      "family": "Federal",
+      "name": "Provincias Unidas",
+      "kind": "Espacio político",
+      "figures": "Maximiliano Pullaro · Martín Llaryora · Gustavo Valdés · Carlos Sadir",
+      "note": "Encuentro de referentes en Río Cuarto; no equivale a afiliación automática de cada gobernador o legislador.",
+      "source": "https://todorosario.com.ar/novedades/los-gobernadores-de-provincias-unidas-buscan-consolidarse-como-proyecto-alterno",
+      "date": "2026-12-08"
+    },
+    {
+      "j": [
+        "C"
+      ],
+      "family": "Peronismo",
+      "name": "Es Ahora Buenos Aires",
+      "kind": "Espacio electoral",
+      "figures": "Leandro Santoro",
+      "note": "Identidad electoral porteña; distinta de la denominación del bloque Fuerza por Buenos Aires.",
+      "source": "https://www.legislatura.gob.ar/seccion/bloques.html",
+      "date": "2026-12-22"
+    },
+    {
+      "j": [
+        "N",
+        "C",
+        "P"
+      ],
+      "family": "Izquierda",
+      "name": "Frente de Izquierda y de Trabajadores – Unidad",
+      "kind": "Alianza electoral previa",
+      "figures": "Myriam Bregman · Nicolás del Caño · Gabriel Solano",
+      "note": "Frente conformado históricamente por PTS, PO, Izquierda Socialista y MST; sus bloques pueden figurar separados.",
+      "source": "https://www.hcdn.gob.ar/diputados/",
+      "date": "2026-12-22"
+    }
+  ],
+  "relations": [
+    {
+      "j": [
+        "N",
+        "P"
+      ],
+      "date": "2026-12-21",
+      "from_": "Javier Milei",
+      "to": "Diego Santilli",
+      "type": "Respaldo público",
+      "note": "El presidente ratificó su preferencia para la gobernación bonaerense; no implica inscripción de lista.",
+      "source": "https://www.rionegro.com.ar/politica/no-tengo-dudas-javier-milei-confirmo-a-diego-santilli-en-buenos-aires-y-hablo-de-una-formula-con-patricia-bullrich-4843560/"
+    },
+    {
+      "j": [
+        "N"
+      ],
+      "date": "2026-12-11",
+      "from_": "LLA",
+      "to": "Rolando Figueroa / Neuquén",
+      "type": "Acuerdo anunciado",
+      "note": "El oficialismo nacional anunció que no presentaría candidato a gobernador en Neuquén; sujeto al proceso de inscripción.",
+      "source": "https://tn.com.ar/politica/2026/12/11/la-libertad-avanza-no-presentara-candidato-a-gobernador-en-neuquen-y-competira-con-lista-corta-en-febrero/"
+    },
+    {
+      "j": [
+        "P"
+      ],
+      "date": "2026-12-17",
+      "from_": "Armado de Karina Milei",
+      "to": "Las Fuerzas del Cielo",
+      "type": "Disputa interna (prensa)",
+      "note": "La cobertura menciona a Pareja y Romo como preferencias de sectores distintos para la vicegobernación.",
+      "source": "https://www.letrap.com.ar/politica/las-once-provincias-donde-karina-milei-presentara-candidatos-nombres-y-grados-competencia-n5429100"
+    },
+    {
+      "j": [
+        "N"
+      ],
+      "date": "2026-12-08",
+      "from_": "Pullaro / Llaryora",
+      "to": "Valdés / Sadir",
+      "type": "Coordinación pública",
+      "note": "Encuentro de Provincias Unidas en Río Cuarto, sin fórmula presidencial registrada.",
+      "source": "https://todorosario.com.ar/novedades/los-gobernadores-de-provincias-unidas-buscan-consolidarse-como-proyecto-alterno"
+    },
+    {
+      "j": [
+        "C"
+      ],
+      "date": "2026-12-16",
+      "from_": "PRO porteño",
+      "to": "LLA",
+      "type": "Hipótesis de negociación",
+      "note": "Posible pacto tratado por la prensa; no hay alianza 2027 acreditada en este registro.",
+      "source": "https://eleconomista.com.ar/politica/jorge-macri-favorito-ciudad-acuerda-milei-n100564"
+    },
+    {
+      "j": [
+        "P"
+      ],
+      "date": "2026-12-18",
+      "from_": "Corrientes peronistas",
+      "to": "Gobernación 2027",
+      "type": "Competencia interna (prensa)",
+      "note": "Diferentes nombres y espacios reclaman participación en la definición de candidaturas.",
+      "source": "https://www.letrap.com.ar/politica/victoria-tolosa-paz-tambien-se-sube-la-carrera-la-gobernacion-y-camina-la-costa-la-paso-la-mira-n5429142"
+    },
+    {
+      "j": [
+        "P"
+      ],
+      "date": "2026-12-15",
+      "from_": "PRO / LLA / UCR",
+      "to": "Reelecciones municipales",
+      "type": "Coincidencia legislativa relevada",
+      "note": "Posicionamientos ante el debate de reelecciones; no significa pacto electoral general.",
+      "source": "https://www.letrap.com.ar/conurbano/reelecciones-el-pro-lla-y-la-ucr-golpean-la-mesa-y-kicillof-solo-le-queda-el-milagro-los-diez-heroes-n5429048"
+    }
+  ]
+}

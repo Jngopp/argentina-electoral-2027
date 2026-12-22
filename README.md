@@ -48,3 +48,9 @@ El formulario guarda estudios **locales** en localStorage; permite edición, bor
 Cada estudio contiene id, j (N/C/P), office, scenario (nombre común para preguntas comparables), firm, start/end (ISO), n, moe (pp), confidence, method, design, source, values (objeto de opción: porcentaje), note, basis (total/validos), kind. Usar null para valores técnicos no informados. Mantener las denominaciones exactas, distinguir valores faltantes de ceros y registrar las discrepancias en note. Las encuestas públicas son una selección editorial inicial, no todas las encuestas existentes.
 
 Pruebas: `node pruebas-encuestas.cjs` y `node pruebas.cjs`.
+
+## Edición 2.1 · Poder político y tendencias
+- `#poder`: cinco cuerpos legislativos, composición por bloque con fecha/fuente, hemiciclos, calculadora aritmética, nóminas de ambas cámaras bonaerenses, autoridades provinciales en cartografía Georef, organizaciones y vínculos fechados con filtros y exportación. Los colores del mapa reflejan una clasificación de origen electoral, no adhesión política actual. Los cortes de las cámaras son independientes. No es una actualización automática.
+- `#encuestas`: 64 escenarios públicos. Las curvas son regresiones locales lineales con kernel tricúbico, ponderación muestral limitada y ajuste por repetición de firma. El ancho configurable es el mínimo de la ventana, que se amplía cuando hay pocas fechas distintas; no extrapola. Solo se ajustan series de oferta idéntica y mínimo tres fechas. Los estudios con fecha conocida solo a nivel mensual conservan `datePrecision: "month"` y se excluyen de la línea y agregados.
+- `#personas`: 52 registros de prensa, 46 fichas persona/cargo/distrito; las candidaturas provinciales fuera de PBA y CABA se consultan en modo Nación. No se atribuye oficialización judicial por una mención periodística.
+- Control de calidad adicional: `node pruebas-poder.cjs`.
