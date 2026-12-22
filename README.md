@@ -1,22 +1,38 @@
 # Argentina Electoral 2027
 
-Observatorio electoral independiente. Versión inicial en desarrollo.
+[Observatorio independiente de Jorge N. Gopp](https://jngopp.github.io/argentina-electoral-2027/)
 
-## Alcance
-Nación, CABA y PBA. Atlas georreferenciado con geometrías oficiales, resultados por mesa y circuito, históricos por categoría, calendario y desdoblamientos, adjudicación de bancas, composición institucional y seguimiento del escrutinio.
+La aplicación se sirve directamente desde la raíz de main con GitHub Pages. Para probarla, ejecutá `python -m http.server 8000` en la raíz y abrí http://localhost:8000. Requiere un navegador actual con DecompressionStream. Las fuentes, Leaflet, las fotos y los datos del atlas se sirven desde el mismo sitio.
 
-## Precandidaturas
-Registro de menciones periodísticas, postulaciones de terceros, aspiraciones públicas, anuncios, presentaciones, oficializaciones y retiros. Cada registro debe incluir persona, partido, cargo, distrito, fecha, fuente y URL; fotografías con atribución. No confundir menciones con candidaturas oficiales.
+## Cobertura
 
-## Hoja de ruta
-- 0.1: interfaz preelectoral y directorio filtrable.
-- 0.2: cartografía oficial.
-- 0.3: históricos y homologación de alianzas.
-- 0.4: laboratorio de adjudicación por reglas legales.
-- 0.5: relevamiento documentado de candidaturas.
-- 0.6–1.0: importación por mesa, auditoría y centro de escrutinio.
+- Nación. Presidencia en 2019 y 2023. Diputados y Senado en 2019, 2021, 2023 y 2025.
+- CABA. Jefatura y juntas en 2019 y 2023. Legislatura en 2019, 2021, 2023 y 2025.
+- PBA. Gobernación e intendencias en 2019 y 2023. Cámaras provinciales en 2019, 2021 y 2023. Concejales en 2021.
+- Resultados provisorios. Las comparaciones por listas respetan sus denominaciones. El Senado nacional admite comparación de la misma cohorte 2019–2025. Las cámaras bonaerenses comparan 2019 y 2023.
 
-No se publicarán datos ficticios como oficiales. Las simulaciones estarán identificadas. Los datos faltantes se mostrarán como no disponibles.
+Los cortes son independientes. No se suman entre cargos. La asistencia se calcula sobre electores de las mesas con sufragios. La presencia de votos es un indicador indirecto de carga en el archivo histórico. El denominador del porcentaje por lista es el voto afirmativo. La fecha de las fuentes de prensa y del calendario figura en la interfaz. El relevamiento es parcial y la actualización editorial es manual.
 
-## Publicación
-Activar GitHub Pages desde Settings > Pages, rama main, carpeta raíz. La publicación requiere configuración del propietario.
+## Datos y atribución
+
+Los archivos .bin son JSON comprimido con gzip. Los electorales se nombran mediante una inicial de jurisdicción, el código de categoría y el año. Contienen un vector de listas y una matriz de mesas con departamento Georef, circuito, mesa, electores, blancos, nulos, otros, indicador de mesa extranjera y votos por lista en el orden del vector. El valor null representa ausencia de registro. Los archivos de geometrías son FeatureCollection en WGS84 con simplificación para uso web.
+
+Los totales se basan en la [DINE](https://www.argentina.gob.ar/dine/resultados-electorales) y [Legislativas 2025](https://datos.mininterior.gob.ar/dataset/elecciones_legislativas_2025), con [Buenos Aires Data](https://data.buenosaires.gob.ar/dataset/elecciones-2025) para la Legislatura de 2025. La cartografía usa [Georef](https://www.argentina.gob.ar/georef/descarga-de-la-base-completa), [circuitos porteños](https://data.buenosaires.gob.ar/dataset/circuitos-electorales), [barrios](https://data.buenosaires.gob.ar/dataset/barrios), [circuitos bonaerenses](https://catalogo.datos.gba.gob.ar/dataset/circuitos-electorales) y, para los otros distritos, los cortes de 2021 y 2025 de [tartagalensis](https://github.com/tartagalensis/circuitos_electorales_AR) bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se normalizaron códigos, se reproyectaron los circuitos porteños y se simplificaron geometrías. El atlas indica la cobertura por unidad. Las fronteras no equivalen necesariamente a la delimitación del año de la elección. La afiliación de un circuito a un barrio es estimativa.
+
+Los retratos provienen de Wikimedia Commons. Los créditos, licencias y enlaces a los archivos originales están en data/precandidaturas.json y en las fichas. Solo se convirtieron las miniaturas a WebP. El grabado de cabecera es una ilustración generada. Se incluyen las licencias de Leaflet y las tipografías Source.
+
+## Ingreso de cortes
+
+La sección Escrutinio incluye una plantilla de ejemplo y puede leer un CSV público vía HTTPS con CORS cada 60 segundos mientras está abierta. No hay conexión oficial de resultados en 2027. La primera fila debe usar este esquema.
+
+```csv
+departamento;circuito;mesa;electores;estado;blancos;nulos;otros;Lista A;Lista B
+02007;1;1;350;cargada;6;3;1;141;109
+02007;2;2;330;pendiente;0;0;0;0;0
+```
+
+Cada corte debe incluir el universo de mesas para una sola categoría y jurisdicción. Se rechazan claves duplicadas, totales por encima del padrón y votos en mesas pendientes. Cada corte válido sustituye al anterior en memoria. La estimación lineal supone que las mesas que faltan se comportan como las ya ingresadas. No es un pronóstico.
+
+## Control de calidad
+
+Ejecutá `node pruebas.cjs` para validar estructuras, sumas, controles del importador y casos de adjudicación. Las reglas y magnitudes son escenarios de referencia. Validalas contra la convocatoria de cada distrito. El sitio no reemplaza la proclamación ni la consulta de telegramas o actas.
