@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "registros": [],
+  "campos": [
+    "persona",
+    "partido",
+    "cargo",
+    "jurisdiccion",
+    "distrito",
+    "estado",
+    "fecha",
+    "fuente",
+    "url",
+    "foto",
+    "atribucion_foto"
+  ]
+}
