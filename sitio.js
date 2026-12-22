@@ -406,7 +406,14 @@ function atlas() {
   }
   board();
 }
+let savedSelection = "",
+  mapLayer = "",
+  mapArea = "";
 function board(live = false) {
+  const sameLevel = map && mapLayer === state.layer && mapArea === state.area;
+  const viewport = sameLevel ? [map.getCenter(), map.getZoom()] : null;
+  const prior = sameLevel ? selected : savedSelection;
+  savedSelection = "";
   cleanup();
   selected = "";
   let id = ++ticket;
@@ -640,9 +647,44 @@ function board(live = false) {
               ...v.l,
             ]),
         ]);
+      selected = groups.has(prior) ? prior : "";
       side(live);
       drawMap(features, live);
-      if (!live) homeExtras();
+      mapLayer = state.layer;
+      mapArea = state.area;
+      const instance = map;
+      if (viewport)
+        requestAnimationFrame(() => {
+          if (instance === map)
+            map.setView(viewport[0], viewport[1], { animate: false });
+        });
+      if (!live) {
+        homeExtras();
+        if (layer !== "local") {
+          const btn = document.createElement("button");
+          btn.textContent = "Compartir vista";
+          $("csv").before(btn);
+          btn.onclick = async () => {
+            const url = new URL(location.href);
+            url.search = new URLSearchParams({
+              j: J,
+              ...state,
+              selected,
+            }).toString();
+            url.hash = "inicio";
+            try {
+              await navigator.clipboard.writeText(url.href);
+              btn.textContent = "Enlace copiado ✓";
+            } catch {
+              show(
+                '<h2>Enlace a la vista</h2><input aria-label="Enlace" id="copyLink" readonly>',
+              );
+              $("copyLink").value = url.href;
+              $("copyLink").select();
+            }
+          };
+        }
+      } else showEvolution(runs[J]);
     })
     .catch((e) => {
       if (ticket === id) {
@@ -929,7 +971,9 @@ function side(live) {
     : "";
   $("side").innerHTML =
     '<div class="eyebrow">' +
-    (live ? "Archivo local" : names[state.code] + " · 20" + state.year) +
+    (live
+      ? "Corte de " + names[runs[J].code]
+      : names[state.code] + " · 20" + state.year) +
     '</div><select aria-label="Ver resultados del territorio" id="territory"><option value="">' +
     clean(areaName("")) +
     " · Total</option>" +
@@ -1764,6 +1808,60 @@ function seats() {
   configUI();
   run();
 }
+function showEvolution(r) {
+  const history = r.history || [];
+  $("bottom").innerHTML =
+    '<div class="paper"><h3>Evolución de la carga</h3><p class="note">Cortes de esta sesión para ' +
+    clean(names[r.code]) +
+    '. Cobertura sobre el universo incluido en cada archivo, sin filtro territorial. Un cambio de universo puede modificar el porcentaje.</p><div class="scroll"><table><thead><tr><th>Hora</th><th>Mesas</th><th>Carga</th><th>Padrón cubierto</th><th>Primera lista</th><th>Voto afirmativo</th></tr></thead><tbody>' +
+    history
+      .slice(-8)
+      .reverse()
+      .map(
+        (x) =>
+          "<tr><td>" +
+          clean(x.time) +
+          "</td><td>" +
+          fmt(x.t.k) +
+          " / " +
+          fmt(x.t.n) +
+          "</td><td>" +
+          pct(ratio(x.t.k, x.t.n)) +
+          "</td><td>" +
+          pct(ratio(x.t.ek, x.t.e)) +
+          "</td><td>" +
+          clean(x.name) +
+          "</td><td>" +
+          pct(x.vote) +
+          "</td></tr>",
+      )
+      .join("") +
+    '</tbody></table></div><p><button id="historyCsv">Exportar los ' +
+    history.length +
+    " cortes ↓</button></p></div>";
+  const ls = [...new Set(history.flatMap((x) => x.lists))];
+  $("historyCsv").onclick = () =>
+    download("cortes-" + r.code, [
+      [
+        "Hora",
+        "Mesas",
+        "Cargadas",
+        "Electores",
+        "Cubiertos",
+        "Afirmativos",
+        ...ls,
+      ],
+      ...history.map((x) => [
+        x.time,
+        x.t.n,
+        x.t.k,
+        x.t.e,
+        x.t.ek,
+        x.t.a,
+        ...ls.map((n) => x.t.l[x.lists.indexOf(n)]),
+      ]),
+    ]);
+}
 function count() {
   if (runs[J]) {
     state.mode = "load";
@@ -1838,8 +1936,20 @@ function count() {
         state.layer = J === "N" ? "prov" : "deps";
         state.mode = "load";
       }
+      let history = runs[j]?.code === code ? runs[j].history : [];
+      let all = totals(data[0].length);
+      for (let row of data[1]) add(all, row);
+      let w = winner(all);
+      history.push({
+        time: new Date().toLocaleString("es-AR"),
+        t: all,
+        lists: data[0],
+        name: w >= 0 ? data[0][w] : w === -2 ? "Empate" : "Sin dato",
+        vote: share(all, w),
+      });
       runs[j] = {
         data,
+        history,
         code,
         name,
         time: new Date().toLocaleTimeString("es-AR"),
@@ -1857,6 +1967,7 @@ function count() {
   }
   $("file").onchange = (e) => {
     let f = e.target.files[0];
+    e.target.value = "";
     if (f) {
       clearInterval(stopTimer);
       stopTimer = null;
@@ -2148,6 +2259,32 @@ function method() {
     "<p>En provincia se simula con los votos de lista ingresados. Se adjudican cocientes enteros, una banca por residuo en orden decreciente entre quienes alcanzan el cociente y, si faltan, el resto a la lista más votada. Si ninguna lista llega al cociente, este se reduce por mitades según el art. 110. Verificá la convocatoria, los votos computables y la magnitud antes de usar los escenarios. La continuidad de bancas se carga manualmente.</p>" +
     "<h2>Créditos y privacidad</h2><p>Las fotografías tienen autor y licencia enlazados en cada ficha. Ilustración de portada generada para esta edición. Tipografías Source Serif 4 y Source Sans 3 de Adobe, bajo SIL OFL. Cartografía interactiva con Leaflet. La guía guarda la preferencia en este navegador. Los CSV importados se procesan en memoria.</p></article>";
 }
+$("menu").onclick = () => {
+  show(
+    '<div class="eyebrow">Argentina Electoral 2027</div><h2>Secciones</h2><div class="linklist">' +
+      Object.entries(sections)
+        .map(([k, v]) => '<a href="#' + k + '">' + v + " →</a>")
+        .join("") +
+      "</div>",
+  );
+  modal.querySelectorAll("a").forEach((a) => (a.onclick = () => modal.close()));
+};
+function restore() {
+  const q = new URLSearchParams(location.search);
+  if (Object.hasOwn(modes, q.get("j"))) J = q.get("j");
+  reset();
+  if (Object.hasOwn(codes(), q.get("code"))) state.code = q.get("code");
+  if (Object.hasOwn(views, q.get("mode"))) state.mode = q.get("mode");
+  if (Object.hasOwn(layers(), q.get("layer"))) state.layer = q.get("layer");
+  for (let k of ["year", "previous"])
+    if (years().includes(q.get(k))) state[k] = q.get(k);
+  for (let k of ["idx", "base"])
+    if (/^\d{1,3}$/.test(q.get(k))) state[k] = Number(q.get(k));
+  if (/^\d{2}(\d{3})?$/.test(q.get("area"))) state.area = q.get("area");
+  savedSelection = q.get("selected") || "";
+  if (q.has("j"))
+    history.replaceState(null, "", location.pathname + location.hash);
+}
 async function init() {
   try {
     [[meta, barr], sec, people] = await Promise.all(
@@ -2155,7 +2292,7 @@ async function init() {
         fetch("data/" + x + ".json").then((r) => r.json()),
       ),
     );
-    reset();
+    restore();
     render();
     addEventListener("hashchange", () => {
       render();

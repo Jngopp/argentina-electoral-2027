@@ -969,3 +969,62 @@ footer button {
     font-size: 16px;
   }
 }
+#menu {
+  display: none;
+}
+.linklist a {
+  display: block;
+  padding: 11px 2px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+@media (max-width: 760px) {
+  .rail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 4.5%;
+  }
+  #menu {
+    display: block;
+    flex: none;
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+  .rail nav {
+    margin: 0;
+    mask-image: linear-gradient(90deg, #000 92%, transparent);
+  }
+  .rail nav a:last-child {
+    margin-right: 24px;
+  }
+  .footnote button {
+    margin-right: 8px;
+  }
+  .footnote {
+    overflow-wrap: anywhere;
+  }
+}
+.footnote button {
+  white-space: nowrap;
+}
+@media (max-width: 930px) {
+  .footnote {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+@media (max-width: 380px) {
+  .brand {
+    font-size: 19px;
+  }
+  .mast {
+    column-gap: 5px;
+  }
+  .brand img {
+    width: 24px;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+}

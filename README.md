@@ -31,7 +31,7 @@ departamento;circuito;mesa;electores;estado;blancos;nulos;otros;Lista A;Lista B
 02007;2;2;330;pendiente;0;0;0;0;0
 ```
 
-Cada corte debe incluir el universo de mesas para una sola categoría y jurisdicción. Se rechazan claves duplicadas, totales por encima del padrón y votos en mesas pendientes. Cada corte válido sustituye al anterior en memoria. La estimación lineal supone que las mesas que faltan se comportan como las ya ingresadas. No es un pronóstico.
+Cada corte debe incluir el universo de mesas para una sola categoría y jurisdicción. Se rechazan claves duplicadas, totales por encima del padrón y votos en mesas pendientes. Cada corte válido sustituye al anterior en el mapa. Se conservan los totales agregados de los cortes de la misma categoría durante la sesión para exportarlos. La estimación lineal supone que las mesas que faltan se comportan como las ya ingresadas. No es un pronóstico.
 
 ## Control de calidad
 
