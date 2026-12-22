@@ -1,6 +1,57 @@
 {
   "version": 1,
-  "registros": [],
+  "registros": [
+    {
+      "persona": "Javier Milei",
+      "partido": "La Libertad Avanza",
+      "cargo": "Presidencia",
+      "jurisdiccion": "Nación",
+      "estado": "Aspiración pública",
+      "fecha": "2026-12-12",
+      "fuente": "Sitio Andino",
+      "url": "https://www.sitioandino.com.ar/politica/javier-milei-confirmo-que-buscara-la-reeleccion-y-dejo-abierta-la-formula-presidencial-n5735472"
+    },
+    {
+      "persona": "Axel Kicillof",
+      "partido": "Peronismo / MDF",
+      "cargo": "Presidencia",
+      "jurisdiccion": "Nación",
+      "estado": "Postulación de terceros",
+      "fecha": "2026-12-20",
+      "fuente": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/politica/elecciones-2027-sin-paso-fechas-y-por-que-patricia-bullrich-y-axel-kicillof-dependen-de-sus-cupulas-4843150/"
+    },
+    {
+      "persona": "Patricia Bullrich",
+      "partido": "La Libertad Avanza",
+      "cargo": "Presidencia",
+      "jurisdiccion": "Nación",
+      "estado": "Aspiración pública",
+      "fecha": "2026-12-20",
+      "fuente": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/politica/elecciones-2027-sin-paso-fechas-y-por-que-patricia-bullrich-y-axel-kicillof-dependen-de-sus-cupulas-4843150/"
+    },
+    {
+      "persona": "Sergio Massa",
+      "partido": "Frente Renovador",
+      "cargo": "Presidencia",
+      "jurisdiccion": "Nación",
+      "estado": "Mención periodística",
+      "fecha": "2026-12-16",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/world/americas/argentinas-congress-scraps-presidential-primaries-win-milei-2026-12-16/"
+    },
+    {
+      "persona": "Diego Santilli",
+      "partido": "La Libertad Avanza",
+      "cargo": "Gobernación",
+      "jurisdiccion": "PBA",
+      "estado": "Postulación de terceros",
+      "fecha": "2026-12-21",
+      "fuente": "DataChaco",
+      "url": "https://www.datachaco.com/656155-javier-milei-anuncio-que-diego-santilli-sera-candidato-a-gobernador-en-la-provincia-de-buenos-aires"
+    }
+  ],
   "campos": [
     "persona",
     "partido",
@@ -13,5 +64,6 @@
     "url",
     "foto",
     "atribucion_foto"
-  ]
+  ],
+  "actualizado": "2026-12-22"
 }
